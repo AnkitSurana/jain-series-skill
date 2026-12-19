@@ -65,8 +65,19 @@ ages, places and facts. Check every character in the scene against the ledger. R
 chapter's cliffhanger early.
 
 ### The story (author's decision)
-Each chapter carries one story, of one of three kinds. Choose the one that fits the chapter best, and record the
-choice and source in `plan.md`. Check `ledger.md` so a story isn't repeated across the series.
+Each chapter carries one story, of one of the three kinds below. Record the choice and source in `plan.md`. Check
+`ledger.md` so a story isn't repeated across the series.
+
+**Order of preference (author's decision).** Look in this order, and stop at the first that fits the chapter well:
+1. **A Jain story from the chapter's reference books:** a true story or a tale told in the source books for this
+   chapter (the main sources in `series-plan.md` and the sections found for the chapter in the library).
+2. **A Jain story from elsewhere in the library:** जैन कथा-कोष, the Acharyas' other books, and the story collections
+   once they are added (flag the Mahapragya story books when one would help).
+3. **A Zen story**, only when no Jain story fits the chapter's point.
+
+Search properly before moving down the list (`find_labels`, `search_books`, `search_text`, `similar_passages`). If
+the chapter uses a story from step 2 or 3, say in `plan.md` why no story from the reference books fit, so the author
+can decide.
 
 | Kind | Where it comes from | Rules |
 |---|---|---|

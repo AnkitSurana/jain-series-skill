@@ -134,7 +134,8 @@ chapters and sub-chapters; once the author agrees it, the chapters are written o
    - the sub-chapters, each with a one-line description
    - the characters' moment and the real-world problems it carries
    - the question it answers
-   - the story (true story, Jain tale or Zen story), its source, and how it enters the characters' world
+   - the story, its source, and how it enters the characters' world: a Jain story from the chapter's reference books
+     first; if it comes from elsewhere, say why (`chapter-structure.md`, "Order of preference")
    - the science questions to research
    - the main sources (book, section)
    - the cliffhanger
@@ -248,7 +249,8 @@ For feedback from the author, the doctrinal reviewer, a subject expert or a read
 - Written for the general public, with no preferred reader. The 15–45 range sets the reading level.
 - Chapter structure: character-led, for now. The number of chapters depends on the topic.
 - Each chapter's story is a documented true story, a Jain tale (e.g. जैन कथा-कोष, the Mahapragya story books) or a Zen
-  story.
+  story. A Jain story from the chapter's reference books comes first; other stories only when none fits
+  (`chapter-structure.md`).
 - Workflow: first the table of contents with chapters and sub-chapters; after the author agrees it, chapters are
   written one by one. A book is at most 300 pages; chapter lengths follow from that, the topic and the sources.
 - Outside scholars may be used. No websites for JVB or Acharya Shri Mahashraman ji for now. Sensitive topics
