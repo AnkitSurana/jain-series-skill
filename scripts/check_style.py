@@ -37,6 +37,9 @@ def allowed(limit, words):
 
 def check(path, rows):
     text = Path(path).read_text(encoding="utf-8")
+    # Drop spaces around line breaks (Markdown indentation) so a name split across two lines still matches.
+    # Line breaks themselves are kept, so line numbers stay right.
+    text = re.sub(r"[ \t]*\n[ \t]*", "\n", text)
     words = len(text.split())
     line_starts = [0] + [m.end() for m in re.finditer("\n", text)]
 

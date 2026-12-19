@@ -59,12 +59,12 @@ never	en	0	\[[^\]]*\b(insert|your name|add|todo|tbd|placeholder)\b[^\]]*\]|\bTOD
 never	en	0	utm_source=|referrer=grok	tracking link
 #
 # --- Author's style decisions (references/style.md) ---
-never	en	0	(?<!Bhagavan )\bMahavira\b	style.md: always "Bhagavan Mahavira"
-never	en	0	(?<!Acharya )\bMahapragya\b|\bMaha[- ]?praj(n|ñ)a\b	style.md: always "Acharya Mahapragya"
-never	en	0	(?<!Acharya Shri )\bMahashraman\b|\bMahashraman\b(?! ji)	style.md: always "Acharya Shri Mahashraman ji"
+never	en	0	(?<!Bhagavan )(?<!Bhagavan\n)\bMahavira\b	style.md: always "Bhagavan Mahavira"
+never	en	0	(?<!Acharya )(?<!Acharya\n)\bMahapragya\b|\bMaha[- ]?praj(n|ñ)a\b	style.md: always "Acharya Mahapragya"
+never	en	0	(?<!Acharya Shri )(?<!Acharya Shri\n)(?<!Shri\n)\bMahashraman\b|\bMahashraman\b(?![ \n]ji)	style.md: always "Acharya Shri Mahashraman ji"
 never	en	0	\bVikram Samvat\b|\bV\.? ?S\.? \d{3,4}\b|\bA\.?D\.? \d|\b\d{1,4} B\.?C\.?\b	style.md: use CE / BCE only
 check	en	0	\b(we|us) Jains\b|\bwe as Jains\b|(^|[.!?]\s+)I (have|think|believe|remember|feel)\b	voice option D: fine inside a character's speech; in the narrator's or author's voice, "we" must include every reader and the author is never "I"
 never	en	0	\b(colou?r(?<!color)|honour|behaviour|favour|labour|neighbour|humour|rumour)(s|ed|ing|ful|able)?\b|\b(centre|theatre|metre|fibre)s?\b|\bcatalogue\b|\btravell(ed|ing|er)\b|\bprogramme\b|\b(defence|offence)\b|\bpractis(e|es|ed|ing)\b	style.md: American spelling
 never	en	0	\b(real|recogn|organ|summar|emphas|apolog|critic|priorit|memor|visual|mesmer|special|categor|minim|maxim|symbol|util|familiar|character|harmon|sympath|agon|civil|central|global|modern|spiritual|random|dramat|standard|stabil|personal|material|capital|author|final|normal)is(e|es|ed|ing|ation|ations)\b	style.md: American spelling (-ize)
-check	en	0	(?<!Acharya )\bBhikshu\b|(?<!Acharya )\bTulsi\b|\bRishabha\b|(?<!Bhagavan )\bRishabhdev\b|\bAdinath\b|(?<!Bhagavan )\bParshva\b	style.md: full name with title every time (ignore if it's a different word or person)
+check	en	0	(?<!Acharya )(?<!Acharya\n)\bBhikshu\b|(?<!Acharya )(?<!Acharya\n)\bTulsi\b|\bRishabha\b|(?<!Bhagavan )(?<!Bhagavan\n)\bRishabhdev\b|\bAdinath\b|(?<!Bhagavan )(?<!Bhagavan\n)\bParshva\b	style.md: full name with title every time (ignore if it's a different word or person)
 never	en	0	\b(judgement|learnt|spelt|misspelt|whilst|amongst|modelled|labelled|cancelled|catalogued)\b|\bfull stops?\b	style.md: American spelling
