@@ -1,0 +1,50 @@
+# jain-series-skill
+
+A Claude Code skill, `jain-series`, for writing **The Lamp Within / अंतर्दीप**: a ten-book series on Jain
+thought in the Terapanth tradition, for Jain Vishva Bharati, written in English for the general public.
+
+The skill guides Claude through the whole writing process:
+
+| Mode | What it does |
+|---|---|
+| S | Build the series cast (an ensemble of invented characters) and their arc across the ten books |
+| A | Plan a book: the table of contents, with chapters, sub-chapters and word budgets (300 pages at most) |
+| A2 | Write the book chapter by chapter, after the table of contents is agreed |
+| B | Research a chapter from the Jain library, outside scholarship and current science |
+| C | Write a chapter, check its style and accuracy, and update the records |
+| D | Review a draft |
+| E | Revise a draft after feedback |
+
+Start with `SKILL.md`. The rules are in `references/`:
+
+- `accuracy.md`: no inventions, checked sources, Hindi understood before it is written in English
+- `series-plan.md`: the ten books, their questions and source books
+- `story-bible.md`: the cast, cliffhangers, fictional monastics and real places
+- `chapter-structure.md`: the character-led chapter, the story, the doodle placeholder
+- `sources-and-citations.md`: the three source layers, science, outside scholars, citations
+- `voice-and-language.md`: the author's voice (option D), the reader, sensitive topics
+- `style.md`: names and titles, Hindi book titles, dates, American spelling
+- `memory-and-continuity.md`: the record files that carry knowledge between chapters and books
+- `ai-writing-checklist.md`: signs of AI writing to avoid
+
+`scripts/check_style.py` checks a draft against `checklist/patterns.tsv` (AI-writing patterns, names, dates,
+spelling, voice) and prints its word count. It needs only Python 3:
+
+```
+python3 jain-series-skill/scripts/check_style.py <draft.md>
+```
+
+## Where it lives
+
+This repository sits inside the project folder `07- Kaushal Muni Project/`, next to the library and the
+`jain-library-mcp` connector. Claude Code finds the skill through a link:
+`.claude/skills/jain-series -> ../../jain-series-skill`. To set it up in a fresh copy of the project:
+
+```
+ln -s ../../jain-series-skill .claude/skills/jain-series
+```
+
+The skill reads the Jain library through the `jain-library-local` connector (full text, this project only). The
+series drafts are written to `series/` in the project folder, not into this repository.
+
+The book text in the library is the publishers' copyright and is not part of this repository.

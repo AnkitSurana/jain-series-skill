@@ -1,0 +1,70 @@
+# level	lang	max	pattern (Python regex, case-insensitive)	note
+# level: never = must not appear; ration = allowed up to max per chapter (N) or per 1000 words (N/1000w);
+# check = reported for a human look, never counted as a failure
+# Source: Wikipedia "Signs of AI writing" (read 2026-12-19). English only: the skill writes English drafts.
+#
+# --- English: overused AI vocabulary ---
+never	en	0	\bdelv(e|es|ed|ing)\b	AI vocabulary
+never	en	0	\btapestr(y|ies)\b	AI vocabulary
+never	en	0	\btestament\b	AI vocabulary ("a testament to")
+never	en	0	\bpivotal\b	AI vocabulary
+never	en	0	\bunderscor(e|es|ed|ing)\b	AI vocabulary
+never	en	0	\bshowcas(e|es|ed|ing)\b	AI vocabulary
+never	en	0	\bboasts?\b	AI vocabulary (= "has")
+never	en	0	\bbolster(s|ed|ing)?\b	AI vocabulary
+never	en	0	\bgarner(s|ed|ing)?\b	AI vocabulary
+never	en	0	\bintricac(y|ies)\b|\bintricate\b	AI vocabulary
+never	en	0	\binterplay\b	AI vocabulary
+never	en	0	\bmeticulous(ly)?\b	AI vocabulary
+never	en	0	\bvibrant\b	AI vocabulary
+never	en	0	\bfoster(s|ed|ing)?\b	AI vocabulary
+never	en	0	\bleverag(e|es|ed|ing)\b	AI vocabulary
+never	en	0	\bmultifaceted\b	AI vocabulary
+never	en	0	\balign(s|ed)? with\b	AI vocabulary
+never	en	0	\bresonat(e|es|ed|ing) with\b	AI vocabulary
+never	en	0	\bvaluable insights?\b	AI vocabulary
+never	en	0	\bdeep dive\b	AI vocabulary
+never	en	0	\bnestled\b|\bin the heart of\b	promotional language
+never	en	0	\bgroundbreaking\b|\brenowned\b|\btransformative\b	promotional language
+never	en	0	\brich (cultural )?heritage\b	promotional language
+never	en	0	\bembark(s|ed|ing)?\b|\bunlock(s|ed|ing)?\b|\bunleash(es|ed|ing)?\b	cliché
+never	en	0	\bin today'?s (fast[- ]paced|modern|digital|busy) world\b	cliché opener
+ration	en	1	\blandscape\b	AI vocabulary unless literal
+ration	en	1	\bcrucial\b	AI vocabulary
+ration	en	1	\benhanc(e|es|ed|ing)\b	AI vocabulary
+ration	en	1	\bprofound(ly)?\b	show depth, don't announce it
+#
+# --- English: grammar patterns ---
+never	en	0	(^|[.!?]\s+)Additionally,	sentence-opening "Additionally"
+never	en	0	\b(serves|stands|functions|operates) as\b	use "is"
+never	en	0	\bplays? an? (crucial|pivotal|vital|key|significant|important) role\b	inflated significance
+never	en	0	\b(is|was|remains) a (reminder|testament)\b	inflated significance
+never	en	0	\bevolving landscape\b|\bindelible mark\b|\bdeeply rooted\b|\bsetting the stage\b	inflated significance
+never	en	0	,\s+(highlighting|underscoring|emphasizing|emphasising|reflecting|symbolizing|symbolising|showcasing|ensuring|fostering|contributing to|cultivating)\b	superficial "-ing" tail
+never	en	0	\b(experts|scholars|critics|observers|researchers) (say|argue|agree|believe|suggest)\b	vague attribution: name them
+never	en	0	\b(studies|research) (shows?|suggests?|proves?)\b	vague attribution: name the study
+never	en	0	\bmany (people )?believe\b|\bit is widely (believed|accepted|held)\b	vague attribution
+never	en	0	\bdespite (these|its|their) challenges\b	formulaic conclusion
+ration	en	1	\bnot (just|only|merely|simply)\b[^.?!]{0,80}\b(but|it'?s|it is)\b	negative parallelism: keep for one real punchline
+ration	en	2	\brather than\b	negative parallelism
+ration	en	3/1000w	—	em dash: use sparingly
+#
+# --- English: chat residue and summaries ---
+never	en	0	\b(in conclusion|in summary|to sum up)\b|(^|[.!?]\s+)Overall,	summary ending
+never	en	0	\bit'?s (important|worth) (to )?(note|noting|remember|mentioning)\b|\bit is (important|worth) (to )?(note|noting|remember)\b	didactic hedge
+never	en	0	\bI hope this helps\b|\bhere is (a|an|the) (revised|draft|summary|breakdown)\b|\bis there anything else\b	chatbot residue (dialogue like 'would you like…' is allowed in stories)
+never	en	0	\bas an AI\b|\blanguage model\b	chatbot residue
+never	en	0	\b(not widely|not well) (documented|known|available)\b|\bbased on (the )?available information\b|\bdetails are (limited|scarce)\b	source-availability hedge
+never	en	0	\[[^\]]*\b(insert|your name|add|todo|tbd|placeholder)\b[^\]]*\]|\bTODO\b|\bTBD\b|\bXX\b	placeholder
+never	en	0	utm_source=|referrer=grok	tracking link
+#
+# --- Author's style decisions (references/style.md) ---
+never	en	0	(?<!Bhagavan )\bMahavira\b	style.md: always "Bhagavan Mahavira"
+never	en	0	(?<!Acharya )\bMahapragya\b|\bMaha[- ]?praj(n|ñ)a\b	style.md: always "Acharya Mahapragya"
+never	en	0	(?<!Acharya Shri )\bMahashraman\b|\bMahashraman\b(?! ji)	style.md: always "Acharya Shri Mahashraman ji"
+never	en	0	\bVikram Samvat\b|\bV\.? ?S\.? \d{3,4}\b|\bA\.?D\.? \d|\b\d{1,4} B\.?C\.?\b	style.md: use CE / BCE only
+check	en	0	\b(we|us) Jains\b|\bwe as Jains\b|(^|[.!?]\s+)I (have|think|believe|remember|feel)\b	voice option D: fine inside a character's speech; in the narrator's or author's voice, "we" must include every reader and the author is never "I"
+never	en	0	\b(colou?r(?<!color)|honour|behaviour|favour|labour|neighbour|humour|rumour)(s|ed|ing|ful|able)?\b|\b(centre|theatre|metre|fibre)s?\b|\bcatalogue\b|\btravell(ed|ing|er)\b|\bprogramme\b|\b(defence|offence)\b|\bpractis(e|es|ed|ing)\b	style.md: American spelling
+never	en	0	\b(real|recogn|organ|summar|emphas|apolog|critic|priorit|memor|visual|mesmer|special|categor|minim|maxim|symbol|util|familiar|character|harmon|sympath|agon|civil|central|global|modern|spiritual|random|dramat|standard|stabil|personal|material|capital|author|final|normal)is(e|es|ed|ing|ation|ations)\b	style.md: American spelling (-ize)
+check	en	0	(?<!Acharya )\bBhikshu\b|(?<!Acharya )\bTulsi\b|\bRishabha\b|(?<!Bhagavan )\bRishabhdev\b|\bAdinath\b|(?<!Bhagavan )\bParshva\b	style.md: full name with title every time (ignore if it's a different word or person)
+never	en	0	\b(judgement|learnt|spelt|misspelt|whilst|amongst|modelled|labelled|cancelled|catalogued)\b|\bfull stops?\b	style.md: American spelling
