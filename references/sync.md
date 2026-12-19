@@ -15,6 +15,9 @@ version", "I'm uploading your chapter"), never in git terms.
 - **Who is working:** check `git -C series config user.name`. If it's empty, ask the person for their name and email
   once, and set them for this repository only (`git -C series config user.name "…"`, `user.email "…"`). Use that name
   in `status.md` and in the save messages.
+- **Always the person's name, never "Claude".** Every "Who" or "in progress by" entry in `status.md`, and the name in
+  every save message, is the person Claude is working for, as `git -C series config user.name` gives it. Claude
+  is the tool, not the collaborator: other people need to know whom to ask.
 - **Access:** each person needs to be invited to the GitHub repository by its owner, and signed in to GitHub on their
   computer once (`SETUP.md`). If fetching or uploading fails because of access, explain that in plain words and
   stop; don't try to work around it.
