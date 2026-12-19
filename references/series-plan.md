@@ -1,6 +1,6 @@
 # Series plan
 
-Source: `proposal/The_Lamp_Within_Proposal_simple.pdf` and the author's notebook. Names below quote the proposal; in
+Source: `book-series/proposal/The_Lamp_Within_Proposal_simple.pdf` and the author's notebook. Names below quote the proposal; in
 drafts, use the forms in `style.md` (e.g. Bhagavan Mahavira, every time).
 
 The invented cast and their real-world issues run through all ten books (`story-bible.md`). Each book's question is

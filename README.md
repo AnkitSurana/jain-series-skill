@@ -32,21 +32,24 @@ Start with `SKILL.md`. The rules are in `references/`:
 spelling, voice) and prints its word count. It needs only Python 3:
 
 ```
-python3 jain-series-skill/scripts/check_style.py <draft.md>
+python3 book-series/jain-series-skill/scripts/check_style.py <draft.md>
 ```
 
 ## Where it lives
 
-This repository sits inside the project folder `07- Kaushal Muni Project/`, next to the library and the
-`jain-library-mcp` connector. Claude Code finds the skill through a link:
-`.claude/skills/jain-series -> ../../jain-series-skill`. To set it up in a fresh copy of the project:
+This repository sits at `book-series/jain-series-skill/` inside the project folder `07- Kaushal Muni Project/`,
+next to the drafts (`book-series/drafts/`). Claude Code finds the skill through a link:
+`.claude/skills/jain-series -> ../../book-series/jain-series-skill`. To set it up in a fresh copy of the project,
+run from the project folder:
 
 ```
-ln -s ../../jain-series-skill .claude/skills/jain-series
+git clone https://github.com/AnkitSurana/jain-series-skill.git book-series/jain-series-skill
+ln -s ../../book-series/jain-series-skill .claude/skills/jain-series
+git clone https://github.com/AnkitSurana/jain-series-drafts.git book-series/drafts
 ```
 
 The skill reads the Jain library through the `jain-library-local` connector (full text, this project only). The
-series drafts are written to `series/` in the project folder, which is a copy of the private repository
+series drafts are written to `book-series/drafts/` in the project folder, which is a copy of the private repository
 `jain-series-drafts`. Claude fetches it before every task and uploads the work after it.
 
 The book text in the library is the publishers' copyright and is not part of this repository.

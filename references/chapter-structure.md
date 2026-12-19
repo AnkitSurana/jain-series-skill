@@ -60,7 +60,7 @@ confirmed: it raises the question without giving the answer away. After the firs
 cliffhanger.
 
 ### The characters
-Their real-world problems, in a scene. Follow `story-bible.md` and `series/character-ledger.md`: the same names,
+Their real-world problems, in a scene. Follow `story-bible.md` and `book-series/drafts/character-ledger.md`: the same names,
 ages, places and facts. Check every character in the scene against the ledger. Resolve or advance the previous
 chapter's cliffhanger early.
 
@@ -71,7 +71,7 @@ choice and source in `plan.md`. Check `ledger.md` so a story isn't repeated acro
 | Kind | Where it comes from | Rules |
 |---|---|---|
 | **Documented true story** | Recorded events: the lives of Bhagavan Mahavira and the other Tirthankaras as the tradition records them; the Acharyas, from Acharya Bhikshu to Acharya Shri Mahashraman ji; monks, nuns and lay followers named in the sources; the Anuvrat and Preksha movements | Must be told in a source you have opened. No composite or "typical" story presented as true. Living private people only if the source is published and public, with nothing private added |
-| **Jain tale** | Story collections such as जैन कथा-कोष (in the library), the Mahapragya story books (महाप्रज्ञ की कथाएं, in `Dheeraj/`, not yet processed: flag when one is needed), and tales told in the Acharyas' books | Present it as a tale or parable from the tradition, not as history. Retell it faithfully from the source |
+| **Jain tale** | Story collections such as जैन कथा-कोष (in the library), the Mahapragya story books (महाप्रज्ञ की कथाएं, in `sources/Dheeraj/`, not yet processed: flag when one is needed), and tales told in the Acharyas' books | Present it as a tale or parable from the tradition, not as history. Retell it faithfully from the source |
 | **Zen story** | Published collections of Zen stories, in a recognized translation | Name it as a Zen story, never as Jain. Retell it in your own words (modern translations may be under copyright) and cite the collection. In "Where the analogy breaks", show where the Zen point meets the Jain teaching and where it parts from it |
 
 For every kind:
@@ -162,4 +162,4 @@ At the end of each chapter (provisional), list every Jain or Indic term used, wi
 - plain spelling in the text (ahimsa, anekanta);
 - in the glossary, the diacritic form (ahiṃsā, anekānta) and the Devanagari form, copied from the source.
 
-Keep one spelling per term across the series in `series/glossary.md`.
+Keep one spelling per term across the series in `book-series/drafts/glossary.md`.

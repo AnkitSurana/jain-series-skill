@@ -28,7 +28,7 @@ In italics, written in English letters the way the title is pronounced (a plain 
 diacritics). For example, श्रमण महावीर becomes something like *Shraman Mahaveer*: these illustrate the method, they are
 not settled spellings.
 - Spell from the Devanagari title `get_book` gives, sounding it out. Keep each title's spelling the same everywhere,
-  and record it in `series/glossary.md` next to the Devanagari.
+  and record it in `book-series/drafts/glossary.md` next to the Devanagari.
 - Add an English meaning in parentheses the first time a title appears in a chapter only if the sentence needs it.
 
 ## Dates (author's decisions)
@@ -49,6 +49,6 @@ program, defense. The style checker flags common British forms.
   answer here.
 
 ## Terms
-One spelling per term across the series, kept in `series/glossary.md`:
+One spelling per term across the series, kept in `book-series/drafts/glossary.md`:
 - plain form in the text;
 - diacritic form and Devanagari (copied from the source) in the glossary.

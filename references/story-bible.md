@@ -8,10 +8,10 @@ characters' story finely, so the teaching arrives inside a life the reader cares
 The author is open to changes in how this is done. The characters' gender, age, setting and faith are still to be
 chosen (open decision 1 in SKILL.md).
 
-## The story bible: `series/story-bible.md`
+## The story bible: `book-series/drafts/story-bible.md`
 One file holds the stable facts about the invented world. Write it in mode S (SKILL.md) before planning any book.
 What changes over time (ages by book, the state of each problem, what each character knows) goes in
-`series/character-ledger.md` instead. How these records are kept, read and kept short is in
+`book-series/drafts/character-ledger.md` instead. How these records are kept, read and kept short is in
 `memory-and-continuity.md`.
 
 1. **The cast.** For each character:
@@ -41,7 +41,7 @@ What changes over time (ages by book, the state of each problem, what each chara
 5. **Timeline.** The year each book takes place and how much time it covers. With the starting ages, this fixes
    every character's age in every chapter: ages follow the timeline, are age-appropriate for what each character
    does, and stay consistent across all ten books.
-6. **Continuity.** What changes chapter by chapter is kept in `series/character-ledger.md` and the chapter summaries,
+6. **Continuity.** What changes chapter by chapter is kept in `book-series/drafts/character-ledger.md` and the chapter summaries,
    not here (`memory-and-continuity.md`).
 
 ## How the story and the sources join

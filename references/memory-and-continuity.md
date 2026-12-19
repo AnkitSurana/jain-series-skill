@@ -1,13 +1,13 @@
 # Memory and continuity: how knowledge carries across chapters and books
 
 The series is ten books, each up to 75,000 words. No single conversation can hold all of it, and it doesn't need to.
-**The files in `series/` are the memory.** A conversation can end at any point and a new one picks up from the files.
+**The files in `book-series/drafts/` are the memory.** A conversation can end at any point and a new one picks up from the files.
 So every fact that later work needs must be written down in the right file, in a short form, as soon as it is
 settled.
 
 ## The record files
 
-Series-wide, in `series/`:
+Series-wide, in `book-series/drafts/`:
 
 | File | Holds | Keep it |
 |---|---|---|
@@ -18,7 +18,7 @@ Series-wide, in `series/`:
 | `glossary.md` | One spelling for every term: plain form, diacritic form, Devanagari from the source, one-line meaning; also each Hindi book title's English spelling | One line per term |
 | `series-summary.md` | The whole series so far in one page: one paragraph per finished book | Under about 1,000 words in total |
 
-Per book, in `series/<NN>-<book-slug>/`:
+Per book, in `book-series/drafts/<NN>-<book-slug>/`:
 
 | File | Holds | Keep it |
 |---|---|---|
@@ -27,7 +27,7 @@ Per book, in `series/<NN>-<book-slug>/`:
 | `handoff.md` | What the next book needs from this one, written when the book is finished (see below) | About 1–2 pages |
 | `chNN/research.md`, `draft.en.md`, `verify.md`, `review.md`, `changes.md` | The full working files | As long as needed, but read only when needed |
 
-## The character ledger: `series/character-ledger.md`
+## The character ledger: `book-series/drafts/character-ledger.md`
 
 One section per character. It holds everything that changes over time, so ages, facts and relationships stay
 consistent across all ten books.

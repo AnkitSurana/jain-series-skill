@@ -31,7 +31,7 @@ The skill writes in English, but it reads Hindi sources and may quote Devanagari
   - If a word looks wrong (broken matras, odd characters, a misspelled common word), don't correct it silently. Note it
     in `verify.md` as "check against print edition".
 - **Book titles and author names:** copy them exactly as `get_book` gives them. Use the same form every time.
-- **Transliteration:** one form per term, from `series/glossary.md`. If a term isn't there yet, add it with its
+- **Transliteration:** one form per term, from `book-series/drafts/glossary.md`. If a term isn't there yet, add it with its
   Devanagari source spelling.
 - Every Prakrit or Sanskrit line goes into `verify.md` to be checked against the latest JVB edition.
 - **Understand first, then write in English (author's instruction).** Read a Hindi source the way a careful human

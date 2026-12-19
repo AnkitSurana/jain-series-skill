@@ -28,7 +28,7 @@ direct fetch tool) before citing it. Never cite a search-result snippet.
 **Layer II sources (author's decision):** no websites for JVB or Acharya Shri Mahashraman ji for now. Use the books
 by Acharya Shri Mahashraman ji and the other Acharyas, Samans and Samanis in the library.
 
-**Books in the project that are not in the library yet.** `Dheeraj/` holds about 34 PDFs that haven't been processed
+**Books in the project that are not in the library yet.** `sources/Dheeraj/` holds about 34 PDFs that haven't been processed
 (Ronak is converting them; don't OCR or read them directly). Several matter for the series, for example:
 - story collections: महाप्रज्ञ की कथाएं भाग 1–2, तुलसी पद्य साहित्य की बोधकथाएं;
 - आगम के आलोक में;

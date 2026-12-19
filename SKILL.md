@@ -56,7 +56,7 @@ is open to changes. When you see a better way, propose it and explain why; don't
 
 ## Where work is saved
 
-**`series/` is shared through the private GitHub repository `jain-series-drafts`** (`references/sync.md`). Several
+**`book-series/drafts/` is shared through the private GitHub repository `jain-series-drafts`** (`references/sync.md`). Several
 people work on it, so **every mode starts by fetching the latest version and taking the task in `status.md`, and
 ends by saving and uploading the work.** Claude does all of this; the person only approves the steps.
 
@@ -64,7 +64,7 @@ Create the files the first time they're needed. **The files are the memory of th
 at any point, and the next one, on any person's computer, continues from them. `references/memory-and-continuity.md` says
 what each file holds, what to read at the start of each mode, and how to keep the working context small.
 
-Series-wide, in `series/`:
+Series-wide, in `book-series/drafts/`:
 
 | File | Holds |
 |---|---|
@@ -75,7 +75,7 @@ Series-wide, in `series/`:
 | `glossary.md` | One spelling for every term and every Hindi book title |
 | `series-summary.md` | The whole series so far, one paragraph per finished book |
 
-Per book, in `series/<NN>-<book-slug>/` (e.g. `series/02-kind-life/`):
+Per book, in `book-series/drafts/<NN>-<book-slug>/` (e.g. `book-series/drafts/02-kind-life/`):
 
 | File | Holds |
 |---|---|
@@ -113,8 +113,8 @@ Ask which mode the user wants if it isn't clear from the request.
    - a one-paragraph arc per book, with each book's question carried by the characters;
    - the book-ending cliffhangers.
 3. Ask the author to choose the characters' gender, age, setting and faith from the options.
-4. Write the chosen cast into `series/story-bible.md`, with each character's starting age and the timeline of all ten
-   books, and open `series/character-ledger.md` with each character's state at the start. Stop for approval. The
+4. Write the chosen cast into `book-series/drafts/story-bible.md`, with each character's starting age and the timeline of all ten
+   books, and open `book-series/drafts/character-ledger.md` with each character's state at the start. Stop for approval. The
    cast can change later; record each change in both files.
 
 ### A. Plan a book: the table of contents first
@@ -198,7 +198,7 @@ open the section yourself and confirm it (`accuracy.md` §1).
 3. At the doodle step, insert the `::: doodle` placeholder block from `chapter-structure.md`. Don't draw or design
    the doodle.
 4. End on the cliffhanger agreed in `plan.md`.
-5. Run `./.venv/bin/python jain-series-skill/scripts/check_style.py <draft>` from the project folder. Fix
+5. Run `./.venv/bin/python book-series/jain-series-skill/scripts/check_style.py <draft>` from the project folder. Fix
    every "never" hit, keep "ration" hits within limits, and look at every "check" hit. The script also prints the
    word count: keep it within about 10% of the chapter's budget. Then read the draft against the whole checklist.
 6. Do the final accuracy pass (`accuracy.md` §8) and write `verify.md`. A draft isn't finished while any row says the
@@ -215,7 +215,7 @@ Works on any draft, including one the author wrote.
    - the structure against the choice in `plan.md`, including the doodle placeholder and the cliffhanger;
    - the word count against the chapter's budget;
    - the story against its source: events unchanged, dramatized dialogue within `accuracy.md` §7;
-   - continuity against `series/story-bible.md`, `character-ledger.md` and the previous chapter's `summary.md`
+   - continuity against `book-series/drafts/story-bible.md`, `character-ledger.md` and the previous chapter's `summary.md`
      (names, ages, facts, what each character knows, the previous cliffhanger picked up);
    - the language against `voice-and-language.md` and the three rules;
    - names and dates against `style.md`;
@@ -262,10 +262,10 @@ For feedback from the author, the doctrinal reviewer, a subject expert or a read
   every book. A character ledger tracks every character's state; chapter summaries and book handoffs carry
   knowledge forward, so no session needs to hold whole earlier books (`memory-and-continuity.md`).
 - Dramatized dialogue in stories is allowed, within the limits in `accuracy.md` §7.
-- `series/` is shared through the private repository `jain-series-drafts`. Claude fetches before every task and
+- `book-series/drafts/` is shared through the private repository `jain-series-drafts`. Claude fetches before every task and
   uploads after it; non-technical collaborators only approve (`sync.md`).
 - Jain sources come from the project's books via `jain-library-local`. Plan with the current library and flag where
-  an unprocessed PDF in `Dheeraj/` would help.
+  an unprocessed PDF in `sources/Dheeraj/` would help.
 - Hindi sources are understood first, then written in English.
 - When sources differ without contradicting, use the latest explanation; when they contradict, ask.
 - Science-like claims in the sources that research doesn't support may be included, attributed, with no "not proven"

@@ -69,7 +69,7 @@ of … found…".
 - **English only, for now.** The series will be written in English first. The Hindi edition comes later, once the
   English is approved, and is not part of this skill.
 - Plain international English. Explain a Jain term the first time it appears, and use the glossary form from
-  `series/glossary.md`.
+  `book-series/drafts/glossary.md`.
 - Hindi sources may be read and quoted (titles, terms, short verses), following `accuracy.md`: copied exactly, never
   retyped from memory.
 - **A global reader.** Explain Indian context a reader abroad wouldn't know (festivals, the monastic life, rupee
