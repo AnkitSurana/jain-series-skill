@@ -13,8 +13,8 @@ Series-wide, in `series/`:
 |---|---|---|
 | `status.md` | One row per book (cast agreed, TOC agreed, book closed) and one row per chapter (planned / researched / drafted / verified / reviewed / approved), with dates. The author's approvals are recorded here. The first file to read in any session | One line per book and per chapter |
 | `story-bible.md` | The cast (fixed facts), relationships, the world, the series arc, the timeline | Stable facts only; no chapter-by-chapter detail |
-| `character-ledger.md` | Each character's state, book by book and chapter by chapter (see below) | One short block per character per book |
-| `ledger.md` | What the series has already used: stories (with source), studies cited, Jain terms first explained in each book and how deeply, cross-references between books | One line per item |
+| `character-ledger.md` | Each character's state, book by book and chapter by chapter (see below). One section per book; write only in the current book's section | One short block per character per book |
+| `ledger.md` | What the series has already used: stories (with source), studies cited, Jain terms first explained in each book and how deeply, cross-references between books. One section per book; write only in the current book's section | One line per item |
 | `glossary.md` | One spelling for every term: plain form, diacritic form, Devanagari from the source, one-line meaning; also each Hindi book title's English spelling | One line per term |
 | `series-summary.md` | The whole series so far in one page: one paragraph per finished book | Under about 1,000 words in total |
 
@@ -73,7 +73,7 @@ Read only these, in this order, and nothing more unless the task needs it:
 
 | Mode | Read |
 |---|---|
-| Any | `status.md`, to see where the work stands |
+| Any | First the sync steps (`sync.md`): fetch the latest version, check and take the task. Then `status.md`, to see where the work stands |
 | S (cast) | `series-plan.md`, the story-bible guide, the existing `story-bible.md` and `character-ledger.md` if any |
 | A (table of contents) | The book's entry in `series-plan.md`; `series-summary.md`; the previous book's `handoff.md`; `story-bible.md`; `character-ledger.md`; `ledger.md` |
 | B (research) | The chapter's entry in `plan.md`; `ledger.md` (to avoid repeats); then the sources |
@@ -95,8 +95,8 @@ Don't read whole earlier drafts, whole books or the whole library "for context".
 - **Keep the record files short.** When a book is finished, compress its detail: the character ledger keeps one
   block per character for that book, `ledger.md` keeps one line per item, and the continuity detail moves into the
   book's `handoff.md`. The story bible holds stable facts only.
-- **Resume, don't restart.** In a new session, read `status.md`, then the table above for the current mode, and
-  continue from there.
+- **Resume, don't restart.** In a new session, fetch the latest version (`sync.md`), read `status.md`, then the
+  table above for the current mode, and continue from there.
 
 ## After every mode, update the records
 | After | Update |
@@ -108,3 +108,5 @@ Don't read whole earlier drafts, whole books or the whole library "for context".
 | D | `review.md`, `status.md` |
 | E | `draft.en.md`, `changes.md`, `summary.md`, and the ledgers if facts changed, `status.md` |
 | End of a book | `handoff.md`, `series-summary.md`, and compress the ledgers |
+
+Then release the task in `status.md`, and save and upload (`sync.md`).

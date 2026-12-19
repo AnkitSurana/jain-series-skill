@@ -25,6 +25,7 @@ Start with `SKILL.md`. The rules are in `references/`:
 - `voice-and-language.md`: the author's voice (option D), the reader, sensitive topics
 - `style.md`: names and titles, Hindi book titles, dates, American spelling
 - `memory-and-continuity.md`: the record files that carry knowledge between chapters and books
+- `sync.md`: fetching and uploading the shared drafts (`jain-series-drafts`) so several people can work together
 - `ai-writing-checklist.md`: signs of AI writing to avoid
 
 `scripts/check_style.py` checks a draft against `checklist/patterns.tsv` (AI-writing patterns, names, dates,
@@ -45,6 +46,7 @@ ln -s ../../jain-series-skill .claude/skills/jain-series
 ```
 
 The skill reads the Jain library through the `jain-library-local` connector (full text, this project only). The
-series drafts are written to `series/` in the project folder, not into this repository.
+series drafts are written to `series/` in the project folder, which is a copy of the private repository
+`jain-series-drafts`. Claude fetches it before every task and uploads the work after it.
 
 The book text in the library is the publishers' copyright and is not part of this repository.

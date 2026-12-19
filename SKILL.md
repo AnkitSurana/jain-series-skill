@@ -33,6 +33,7 @@ step:
 | `references/voice-and-language.md` | Writing or reviewing; includes sensitive topics |
 | `references/style.md` | Writing or reviewing: the author's forms for names, honorifics and dates |
 | `references/memory-and-continuity.md` | Always: the record files, what to read in each mode, keeping the context small, passing knowledge between books |
+| `references/sync.md` | Always: fetching the latest version before work, taking a chapter, uploading after work, clashes |
 | `references/ai-writing-checklist.md` | Writing or reviewing |
 
 ## The three rules (the author's "What not to do")
@@ -55,8 +56,12 @@ is open to changes. When you see a better way, propose it and explain why; don't
 
 ## Where work is saved
 
-Create `series/` and these files the first time they're needed. **The files are the memory of the series:** a
-conversation can stop at any point, and the next one continues from them. `references/memory-and-continuity.md` says
+**`series/` is shared through the private GitHub repository `jain-series-drafts`** (`references/sync.md`). Several
+people work on it, so **every mode starts by fetching the latest version and taking the task in `status.md`, and
+ends by saving and uploading the work.** Claude does all of this; the person only approves the steps.
+
+Create the files the first time they're needed. **The files are the memory of the series:** a conversation can stop
+at any point, and the next one, on any person's computer, continues from them. `references/memory-and-continuity.md` says
 what each file holds, what to read at the start of each mode, and how to keep the working context small.
 
 Series-wide, in `series/`:
@@ -92,8 +97,9 @@ Per book, in `series/<NN>-<book-slug>/` (e.g. `series/02-kind-life/`):
 
 Drafts stay on this computer; don't upload them or the book text anywhere (project rule).
 
-**Every mode starts by reading only what `memory-and-continuity.md` lists for it, and ends by updating the records
-it lists.** Don't read earlier drafts or whole books "for context".
+**Every mode starts with the sync steps (`sync.md`: fetch, check, take), then reads only what
+`memory-and-continuity.md` lists for it. It ends by updating the records it lists, releasing the task, and saving
+and uploading (`sync.md`).** Don't read earlier drafts or whole books "for context".
 
 ## Modes
 
@@ -256,6 +262,8 @@ For feedback from the author, the doctrinal reviewer, a subject expert or a read
   every book. A character ledger tracks every character's state; chapter summaries and book handoffs carry
   knowledge forward, so no session needs to hold whole earlier books (`memory-and-continuity.md`).
 - Dramatized dialogue in stories is allowed, within the limits in `accuracy.md` §7.
+- `series/` is shared through the private repository `jain-series-drafts`. Claude fetches before every task and
+  uploads after it; non-technical collaborators only approve (`sync.md`).
 - Jain sources come from the project's books via `jain-library-local`. Plan with the current library and flag where
   an unprocessed PDF in `Dheeraj/` would help.
 - Hindi sources are understood first, then written in English.
