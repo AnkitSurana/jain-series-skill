@@ -72,7 +72,7 @@ Each chapter carries one story, of one of the three kinds below. Record the choi
 1. **A Jain story from the chapter's reference books:** a true story or a tale told in the source books for this
    chapter (the main sources in `series-plan.md` and the sections found for the chapter in the library).
 2. **A Jain story from elsewhere in the library:** जैन कथा-कोष, the Acharyas' other books, and the story collections
-   once they are added (flag the Mahapragya story books when one would help).
+   once they are added (flag Acharya Mahapragya's story books when one would help).
 3. **A Zen story**, only when no Jain story fits the chapter's point.
 
 Search properly before moving down the list (`find_labels`, `search_books`, `search_text`, `similar_passages`). If
@@ -82,7 +82,7 @@ can decide.
 | Kind | Where it comes from | Rules |
 |---|---|---|
 | **Documented true story** | Recorded events: the lives of Bhagavan Mahavira and the other Tirthankaras as the tradition records them; the Acharyas, from Acharya Bhikshu to Acharya Shri Mahashraman ji; monks, nuns and lay followers named in the sources; the Anuvrat and Preksha movements | Must be told in a source you have opened. No composite or "typical" story presented as true. Living private people only if the source is published and public, with nothing private added |
-| **Jain tale** | Story collections such as जैन कथा-कोष (in the library), the Mahapragya story books (महाप्रज्ञ की कथाएं, in `sources/Dheeraj/`, not yet processed: flag when one is needed), and tales told in the Acharyas' books | Present it as a tale or parable from the tradition, not as history. Retell it faithfully from the source |
+| **Jain tale** | Story collections such as जैन कथा-कोष (in the library), Acharya Mahapragya's story books (महाप्रज्ञ की कथाएं, in `sources/Dheeraj/`, not yet processed: flag when one is needed), and tales told in the Acharyas' books | Present it as a tale or parable from the tradition, not as history. Retell it faithfully from the source |
 | **Zen story** | Published collections of Zen stories, in a recognized translation | Name it as a Zen story, never as Jain. Retell it in your own words (modern translations may be under copyright) and cite the collection. In "Where the analogy breaks", show where the Zen point meets the Jain teaching and where it parts from it |
 
 For every kind:

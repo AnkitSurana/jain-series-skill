@@ -248,7 +248,7 @@ For feedback from the author, the doctrinal reviewer, a subject expert or a read
   the practice and the questions (`voice-and-language.md`).
 - Written for the general public, with no preferred reader. The 15–45 range sets the reading level.
 - Chapter structure: character-led, for now. The number of chapters depends on the topic.
-- Each chapter's story is a documented true story, a Jain tale (e.g. जैन कथा-कोष, the Mahapragya story books) or a Zen
+- Each chapter's story is a documented true story, a Jain tale (e.g. जैन कथा-कोष, Acharya Mahapragya's story books) or a Zen
   story. A Jain story from the chapter's reference books comes first; other stories only when none fits
   (`chapter-structure.md`).
 - Workflow: first the table of contents with chapters and sub-chapters; after the author agrees it, chapters are
