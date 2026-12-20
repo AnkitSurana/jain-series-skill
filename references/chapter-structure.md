@@ -30,7 +30,7 @@ Book layout, including whether step names appear in the printed book, is out of 
 4. Discussion: tradition, scholars, science, and back to the characters' life
 5. Where the analogy breaks
 6. Back to the story: the story and the characters, seen anew
-7. Doodle placeholder
+7. Doodle placeholder, placed inside the text at the exact point it illustrates (not a section of its own)
 8. A practice, tried by a character and offered to the reader
 9. Three questions
 10. Cliffhanger
@@ -200,11 +200,15 @@ It is about where a comparison stops fitting, never about whether science suppor
 Return to the story and to the characters, and look at both again with what the reader now knows.
 
 ### Doodle placeholder (required in every chapter)
-Don't draw or generate images. Write a clear description the author can draw from later. Give it **its own
-heading**, so it can't be missed, and place it where it should appear in the chapter:
+Don't draw or generate images. Write a clear description the author can draw from later.
+
+**Where it goes (author's decision):** inside the text, between two paragraphs, at the exact point the doodle
+illustrates: for example, right after the story's last line, or right after the passage that states the idea it
+shows. **Never under its own section heading**, and never just below the chapter title or at the end of the chapter.
+Mark it with a bold label line so it stands out:
 
 ```
-## Doodle (placeholder: to be drawn by the author)
+**[Doodle placeholder: to be drawn by the author]**
 
 ::: doodle
 Idea: <the one idea from this chapter the doodle should carry, in one sentence>
@@ -214,7 +218,7 @@ Composition: <what is in the center, what is around it, foreground and backgroun
 The key detail: <the one visual detail that makes the idea land>
 Expressions: <faces and body language of the people shown>
 Text in the doodle: <one caption or speech bubble, at most one short line, or "none">
-Size and placement: <half page or full page; after which section>
+Size and placement: <half page or full page; "here, right after …" naming the passage it follows>
 :::
 ```
 

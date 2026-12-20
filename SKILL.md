@@ -204,8 +204,9 @@ open the section yourself and confirm it (`accuracy.md` §1).
    `plan.md`, plus `voice-and-language.md` and `style.md`.
 2. Every factual sentence traces to `research.md`, including facts spoken by characters. A punchline may be your own
    words; a fact may not.
-3. At the doodle step, insert the doodle placeholder, under its own heading, with every line of the description filled
-   in (`chapter-structure.md`, "Doodle placeholder"). Don't draw it. A chapter without it isn't finished.
+3. Insert the doodle placeholder inside the text, at the exact point it illustrates (not under a heading of its own),
+   with the bold label line and every line of the description filled in (`chapter-structure.md`, "Doodle
+   placeholder"). Don't draw it. A chapter without it isn't finished.
 4. Put no citations in the running text. Write the chapter's notes in `chNN/notes.md` (they go at the end of the
    book, not after the chapter): a source note for every quotation,
    fact, story and study, and a full term note for every Jain term appearing for the first time in the book
@@ -231,7 +232,8 @@ Works on any draft, including one the author wrote.
    - the Notes: every source present, no citations left in the running text, a full term note at each term's first
      appearance in the book, and every note in the agreed form (bold lead-in of 4–10 words copied from the text, then
      the source and explanation; never a one-word key);
-   - the doodle placeholder: present, under its own heading, every line filled in;
+   - the doodle placeholder: present, inside the text at the point it illustrates (not under its own heading), every
+     line filled in;
    - no glossary at the end of the chapter;
    - continuity against `book-series/drafts/story-bible.md`, `character-ledger.md` and the previous chapter's `summary.md`
      (names, ages, facts, what each character knows, the previous cliffhanger picked up);
