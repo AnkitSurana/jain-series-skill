@@ -135,8 +135,10 @@ chapters and sub-chapters; once the author agrees it, the chapters are written o
    - the sub-chapters, each with a one-line description
    - the characters' moment and the real-world problems it carries
    - the question it answers
-   - the story, its source, and how it enters the characters' world: a Jain story from the chapter's reference books
-     first; if it comes from elsewhere, say why (`chapter-structure.md`, "Order of preference")
+   - the main story, its source, and how it enters the characters' world: a Jain story from the chapter's reference
+     books first; if it comes from elsewhere, say why (`chapter-structure.md`, "The story")
+   - any other stories planned (fable, biographical, Zen, historical), with their sources
+   - the Jain terms that appear for the first time in the book in this chapter, which get a full term note
    - the science questions to research
    - the main sources (book, section)
    - the cliffhanger
@@ -199,13 +201,16 @@ open the section yourself and confirm it (`accuracy.md` §1).
    words; a fact may not.
 3. At the doodle step, insert the `::: doodle` placeholder block from `chapter-structure.md`. Don't draw or design
    the doodle.
-4. End on the cliffhanger agreed in `plan.md`.
-5. Run `./.venv/bin/python book-series/jain-series-skill/scripts/check_style.py <draft>` from the project folder. Fix
+4. Put no citations in the running text. End the chapter with its **Notes**: a source note for every quotation,
+   fact, story and study, and a full term note for every Jain term appearing for the first time in the book
+   (`chapter-structure.md`, "Notes"; check `ledger.md` for terms already explained in this book).
+5. End on the cliffhanger agreed in `plan.md`.
+6. Run `./.venv/bin/python book-series/jain-series-skill/scripts/check_style.py <draft>` from the project folder. Fix
    every "never" hit, keep "ration" hits within limits, and look at every "check" hit. The script also prints the
    word count: keep it within about 10% of the chapter's budget. Then read the draft against the whole checklist.
-6. Do the final accuracy pass (`accuracy.md` §8) and write `verify.md`. A draft isn't finished while any row says the
+7. Do the final accuracy pass (`accuracy.md` §8) and write `verify.md`. A draft isn't finished while any row says the
    source doesn't match.
-7. Write `summary.md`, and update `character-ledger.md`, `ledger.md`, `glossary.md` and `status.md`.
+8. Write `summary.md`, and update `character-ledger.md`, `ledger.md`, `glossary.md` and `status.md`.
 
 ### D. Review a draft
 Works on any draft, including one the author wrote.
@@ -217,6 +222,8 @@ Works on any draft, including one the author wrote.
    - the structure against the choice in `plan.md`, including the doodle placeholder and the cliffhanger;
    - the word count against the chapter's budget;
    - the story against its source: events unchanged, dramatized dialogue within `accuracy.md` §7;
+   - the Notes: every source present, no citations left in the running text, and a full term note at each term's
+     first appearance in the book;
    - continuity against `book-series/drafts/story-bible.md`, `character-ledger.md` and the previous chapter's `summary.md`
      (names, ages, facts, what each character knows, the previous cliffhanger picked up);
    - the language against `voice-and-language.md` and the three rules;
@@ -250,9 +257,13 @@ For feedback from the author, the doctrinal reviewer, a subject expert or a read
   the practice and the questions (`voice-and-language.md`).
 - Written for the general public, with no preferred reader. The 15–45 range sets the reading level.
 - Chapter structure: character-led, for now. The number of chapters depends on the topic.
-- Each chapter's story comes only from the reference books in the library: a documented true story or a Jain tale
-  (e.g. जैन कथा-कोष, Acharya Mahapragya's story books once added). The chapter's own reference books come first. No
-  Zen or other outside stories (`chapter-structure.md`).
+- Each chapter's main story comes from the reference books in the library: a documented true story or a Jain tale
+  (e.g. जैन कथा-कोष, Acharya Mahapragya's story books once added), the chapter's own reference books first. Shorter
+  stories of other kinds may be added besides it: fables, motivational and biographical stories, Zen stories,
+  historical events, each real and sourced (`chapter-structure.md`).
+- Every chapter ends with a **Notes** section in the style of *The Power of Habit* and *Think Like a Monk*: no
+  citations in the running text; source notes keyed to the words they belong to; and a detailed explanation of each
+  Jain term (jina, arhat, arihant, jinendra…) the first time it appears in a book (`chapter-structure.md`, "Notes").
 - Workflow: first the table of contents with chapters and sub-chapters; after the author agrees it, chapters are
   written one by one. A book is at most 300 pages; chapter lengths follow from that, the topic and the sources.
 - Outside scholars may be used. No websites for JVB or Acharya Shri Mahashraman ji for now. Sensitive topics
@@ -285,7 +296,6 @@ For feedback from the author, the doctrinal reviewer, a subject expert or a read
 | 4 | Is "seeing, acting and holding" a framework for the series? | Not used as a framework | series-plan.md |
 | 5 | Central thesis | The tagline; each book's thesis is its question | series-plan.md |
 | 6 | Glossary place; diacritics | End of each chapter; plain in text, diacritics and Devanagari in the glossary | chapter-structure.md |
-| 7 | Final citation style | Short inline citations | sources-and-citations.md |
-| 8 | Which notebook page 3 is final | The fuller "Language" page | voice-and-language.md |
-| 9 | AI-writing rules vs punchlines | "never" and "ration" levels | ai-writing-checklist.md |
-| 10 | A Claude Desktop version (uses `jain-library`, no book text) | Not built | — |
+| 7 | Which notebook page 3 is final | The fuller "Language" page | voice-and-language.md |
+| 8 | AI-writing rules vs punchlines | "never" and "ration" levels | ai-writing-checklist.md |
+| 9 | A Claude Desktop version (uses `jain-library`, no book text) | Not built | — |

@@ -5,8 +5,11 @@
 - Every chapter and every book ends on a cliffhanger.
 - **Structure: Option 1, character-led, for now.** The author may change it later; options 2 and 3 are kept for
   reference.
-- **Each chapter's story comes only from the reference books** in the library: a documented true story or a Jain
-  tale (see "The story" below). No stories from other traditions or outside sources.
+- **Each chapter's main story comes from the reference books** in the library: a documented true story or a Jain
+  tale. **Other stories may be added** besides it: fables, motivational and biographical stories, Zen stories,
+  historical events (see "The story" and "Other stories" below).
+- **Every chapter ends with a Notes section**, in the style of books such as *The Power of Habit* and *Think Like a
+  Monk*: sources, and a detailed explanation of each term the first time it appears (see "Notes" below).
 - **The number of chapters in a book depends on the topic.** Plan as many chapters as the book's question needs. No
   fixed count.
 - The doodle is a placeholder only.
@@ -28,6 +31,7 @@ Book layout, including whether step names appear in the printed book, is out of 
 9. Three questions
 10. Cliffhanger
 11. Glossary of the chapter's terms
+12. Notes
 
 **Option 2. The author's notebook:**
 1. Teaser
@@ -66,10 +70,10 @@ ages, places and facts. Check every character in the scene against the ledger. R
 chapter's cliffhanger early.
 
 ### The story (author's decision)
-Each chapter carries one story, of one of the two kinds below. **It must come from the reference books (author's
-decision):** the books in the project's library. Never use stories from other traditions (no Zen or other
-religions' stories) or from outside sources. Record the choice and source in `plan.md`. Check `ledger.md` so a
-story isn't repeated across the series.
+Each chapter carries one **main story**, of one of the two kinds below, and it comes from the **reference books**
+(the books in the project's library). Record the choice and source in `plan.md`. Check `ledger.md` so a story isn't
+repeated across the series. Other kinds of stories can be added besides the main one ("Other stories" below), but
+they never replace it.
 
 **Where to look, in order (author's decision).** Stop at the first that fits the chapter well:
 1. **The chapter's own reference books:** a true story or a tale told in the source books for this chapter (the main
@@ -93,7 +97,27 @@ For every kind:
 - Where versions of a Jain story differ, follow the Terapanth version, or the latest explanation if they don't
   contradict (`accuracy.md` §4). Record the others in `verify.md`.
 
-Ways it can enter the characters' world (choose per chapter and record in `plan.md`):
+### Other stories (author's decision)
+Besides the main story, a chapter may use shorter stories of other kinds, where they make a point land:
+- **fables** and parables;
+- **motivational and biographical stories** of real people;
+- **Zen stories**;
+- **historical events**.
+
+Rules:
+- **Real and sourced, like everything else.** Take each one from a published source you have opened (a recognized
+  collection, a biography, a history), cite it in the Notes, and tell it as the source tells it. No invented
+  anecdotes, no "a famous story says" without a source, and no quotes put into a real person's mouth.
+- **Name what it is.** A Zen story is introduced as a Zen story, a fable as a fable, never as Jain teaching. Where
+  its point differs from the Jain teaching, say so in "Where the analogy breaks".
+- **Retell in your own words.** Modern translations and biographies may be under copyright; quote at most a
+  sentence (`sources-and-citations.md`, "Copyright").
+- **Keep them short and few,** so the main story and the teaching stay at the center. They count toward the
+  chapter's word budget.
+- Plan them in the table of contents with their sources, and check `ledger.md` so none is repeated.
+
+### How a story enters the characters' world
+Choose per chapter and record in `plan.md`:
 
 | Way | How |
 |---|---|
@@ -175,4 +199,45 @@ At the end of each chapter (provisional), list every Jain or Indic term used, wi
 - plain spelling in the text (ahimsa, anekanta);
 - in the glossary, the diacritic form (ahiṃsā, anekānta) and the Devanagari form, copied from the source.
 
-Keep one spelling per term across the series in `book-series/drafts/glossary.md`.
+Keep one spelling per term across the series in `book-series/drafts/glossary.md`. The full explanation of a term
+goes in the Notes, at its first appearance (below).
+
+### Notes (author's decision)
+Every chapter ends with a **Notes** section, in the style of books such as *The Power of Habit* and *Think Like a
+Monk*. The text itself stays clean: no numbers, brackets or citations in the running prose. Each note starts with the
+words from the text it belongs to, in italics, then gives the note:
+
+(An example of the form, taken from Book 1's plan.)
+
+```
+## Notes
+
+*"one whose knowing goes beyond the senses"*: Acharya Mahapragya, *Jain Dharm ka Pravesh Path*, 2001, para. 29.
+Acharya Mahapragya gives two meanings of jina, and prefers this one (paras. 32–33).
+
+*jina*: <the detailed explanation of the term, with its sources>
+```
+
+Notes are in the order their words appear in the chapter. When the book is laid out, they are gathered at the back
+by chapter, as in those books (layout is out of scope for now).
+
+**Two kinds of note:**
+1. **Source notes.** Every quotation, fact, story, study and figure gets one: the full source in the forms of
+   `sources-and-citations.md` ("Citing in the draft"), plus anything the reader may want to know about it (a
+   variant version, an edition, a translation note).
+2. **Term notes.** The **first time a Jain or Indic term appears in a book** (for example *jina*, *arhat*,
+   *arihant*, *jinendra*, *tirthankara*, *siddha*, *kevalgyan*, *karma*, *samayik*), the Notes give a **detailed
+   explanation**, built from the sources:
+   - what the word means, and where it comes from (the root and etymology, as the sources give them);
+   - how the tradition uses it, and what it does and doesn't mean;
+   - how it relates to nearby terms and spelling forms (for example *arhat*, *arihant* and *arahanta*; *jina* and
+     *jinendra*), and which form this series uses;
+   - where the series goes deeper into it ("Book 5 returns to this");
+   - its sources, cited like any other note.
+
+   In the text, the term gets only a short plain explanation the first time, so the reader isn't held up; the
+   detail waits in the Notes. Later chapters of the same book use the term without a new note. Each book starts
+   afresh, because each book must be readable on its own; a later book may give a shorter note that points back.
+
+Record in `ledger.md` which terms got a full note in which book and chapter, so none is missed or repeated within a
+book. Every term note follows `accuracy.md`: nothing in it may go beyond what the sources say.

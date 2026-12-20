@@ -7,7 +7,7 @@ has two parts:
 1. **Patterns**, which `scripts/check_style.py` finds (exact lists in `checklist/patterns.tsv`).
 2. **Judgment checks**, which a script can't catch. Read for them yourself.
 
-Levels (open decision 9 in SKILL.md): **never** = remove every one; **ration** = allowed up to a limit, only where it
+Levels (open decision 8 in SKILL.md): **never** = remove every one; **ration** = allowed up to a limit, only where it
 earns its place. Punchlines from the author's language notes may use a rationed form (one "not X but Y" per chapter) when it is
 a real "aha" line.
 

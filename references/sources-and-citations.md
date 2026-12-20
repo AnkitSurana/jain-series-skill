@@ -52,8 +52,9 @@ the same rules as everything else:
 Outside scholarship never overrides the Terapanth sources on what the tradition teaches. Where they differ, give the
 tradition's teaching as the teaching, and the scholar's view as the scholar's.
 
-**Chapter stories come only from the library's books** (`chapter-structure.md`, "The story"). Outside sources can
-inform the discussion (scholars, science), never the story.
+**Stories.** Each chapter's main story comes from the library's books. Shorter stories of other kinds (fables,
+motivational and biographical stories, Zen stories, historical events) may be added, each from a published source
+you have opened and cited in the Notes (`chapter-structure.md`, "Other stories").
 
 **Library notes:**
 - The four जैन विद्या भाग 1–4 books have text but no vectors yet, so `similar_passages` won't find them. Use
@@ -102,14 +103,15 @@ The author wants the practices and ideas tied to current science, for a better a
 - Name the text or scholar. Use the tradition's own terms correctly.
 - Compare fairly. Show where it meets the Jain idea and where it differs, without ranking.
 
-## Citing in the draft
-- Keep it short and inline in the draft, in these forms (templates, not real references):
+## Citing in the draft (author's decision: Notes, not inline)
+- **No citations in the running text.** Every source goes in the chapter's **Notes** section, keyed by the words it
+  belongs to (`chapter-structure.md`, "Notes"), in the style of *The Power of Habit* and *Think Like a Monk*.
+- Write each source in these forms (templates, not real references):
   - a book you read: (<author>, *<title>*, <year of the copy>, <unit> <n>), where the unit is p. / para. / line, as
     the connector gives it
   - a verse read inside another book: (<Agam> <chapter.verse>, as quoted in <author>, *<title>*, <unit> <n>)
   - science: (<first author>, <year>, *<journal>*)
-- The final citation style is the publisher's choice (open decision 7 in SKILL.md). Drafts are plain Markdown;
-  no PDF.
+- The publisher may adjust the exact format at layout. Drafts are plain Markdown; no PDF.
 - Full references go in the chapter's `research.md`. Include the URL or DOI you opened for web sources.
 - No tracking links (utm_…), and no links to a site's home page instead of the page itself.
 

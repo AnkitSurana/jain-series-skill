@@ -20,7 +20,8 @@ Start with `SKILL.md`. The rules are in `references/`:
 - `accuracy.md`: no inventions, checked sources, Hindi understood before it is written in English
 - `series-plan.md`: the ten books, their questions and source books
 - `story-bible.md`: the cast, cliffhangers, fictional monastics and real places
-- `chapter-structure.md`: the character-led chapter, the story, the doodle placeholder
+- `chapter-structure.md`: the character-led chapter, the main story and other stories, the doodle placeholder, the
+  Notes section (sources and term explanations)
 - `sources-and-citations.md`: the three source layers, science, outside scholars, citations
 - `voice-and-language.md`: the author's voice (option D), the reader, sensitive topics
 - `style.md`: names and titles, Hindi book titles, dates, American spelling

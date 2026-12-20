@@ -47,7 +47,7 @@ What changes over time (ages by book, the state of each problem, what each chara
 ## How the story and the sources join
 - **The characters' issue raises the chapter's question.** The teaching answers it; it is never a lecture placed next
   to the story.
-- **The chapter's story (a true story or a Jain tale from the reference books) comes into the characters' world
+- **The chapter's main story (a true story or a Jain tale from the reference books) comes into the characters' world
   naturally**:
   someone tells it, a character reads or hears it, visits the place where a true story happened, or it mirrors what
   just happened. How it arrives is a choice per chapter (see `chapter-structure.md`).

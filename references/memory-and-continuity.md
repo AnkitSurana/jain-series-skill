@@ -14,7 +14,7 @@ Series-wide, in `book-series/drafts/`:
 | `status.md` | One row per book (cast agreed, TOC agreed, book closed) and one row per chapter (planned / researched / drafted / verified / reviewed / approved), with dates. The author's approvals are recorded here. The first file to read in any session | One line per book and per chapter |
 | `story-bible.md` | The cast (fixed facts), relationships, the world, the series arc, the timeline | Stable facts only; no chapter-by-chapter detail |
 | `character-ledger.md` | Each character's state, book by book and chapter by chapter (see below). One section per book; write only in the current book's section | One short block per character per book |
-| `ledger.md` | What the series has already used: stories (with source), studies cited, Jain terms first explained in each book and how deeply, cross-references between books. One section per book; write only in the current book's section | One line per item |
+| `ledger.md` | What the series has already used: stories of every kind (with source), studies cited, Jain terms that got a full note in each book (and in which chapter), cross-references between books. One section per book; write only in the current book's section | One line per item |
 | `glossary.md` | One spelling for every term: plain form, diacritic form, Devanagari from the source, one-line meaning; also each Hindi book title's English spelling | One line per term |
 | `series-summary.md` | The whole series so far in one page: one paragraph per finished book | Under about 1,000 words in total |
 
@@ -52,7 +52,8 @@ writing any scene, check every character in it against the ledger.
 Written at the end of mode C, and updated after any revision. It covers:
 - the story events in a few lines, and the cliffhanger;
 - the teaching covered, in one or two lines, with the main sources;
-- the story used (true story or Jain tale, with its reference book) and the practice;
+- the main story (true story or Jain tale, with its reference book), any other stories used, and the practice;
+- the terms that got a full note in this chapter;
 - any new fact about a character (also put into the character ledger).
 
 Later chapters read these summaries, **not the earlier drafts**.

@@ -1,6 +1,6 @@
 # Voice and language
 
-From the author's notebook, section 4 "Language" (the fuller version of page 3; open decision 8 in SKILL.md).
+From the author's notebook, section 4 "Language" (the fuller version of page 3; open decision 7 in SKILL.md).
 
 ## The aim
 Build a systematic way of thinking that helps people understand Jainism:
