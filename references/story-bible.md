@@ -47,7 +47,8 @@ What changes over time (ages by book, the state of each problem, what each chara
 ## How the story and the sources join
 - **The characters' issue raises the chapter's question.** The teaching answers it; it is never a lecture placed next
   to the story.
-- **The chapter's story (a true story, a Jain tale or a Zen story) comes into the characters' world naturally**:
+- **The chapter's story (a true story or a Jain tale from the reference books) comes into the characters' world
+  naturally**:
   someone tells it, a character reads or hears it, visits the place where a true story happened, or it mirrors what
   just happened. How it arrives is a choice per chapter (see `chapter-structure.md`).
 - **The discussion stays sourced.** Characters may ask, doubt and argue. But a teaching, quote, verse, study or
@@ -90,6 +91,16 @@ Terapanth Bhawan, a JVB center, Ladnun, a pilgrimage site). Conditions:
   describe them: how they travel, eat, speak, accept alms, and use or avoid things. Sadhus and sadhvis follow
   different rules from Samans and Samanis. Check every such detail in the sources and list it in `verify.md`. Never
   show a monastic doing something their order forbids.
+- **Who may talk to whom (author's decision).**
+  - **Female characters interact only with Sadhvis and Samanis**, never with a Muni.
+  - **Male characters interact with Munis** (and Samans).
+  - **A Muni speaks with a woman only in an extreme case, and then only with an elderly woman.** Don't use this
+    exception casually; when a scene needs it, say why in `plan.md`.
+  - Any other pairing not listed here: ask the author before writing it.
+  - So the cast needs a monastic figure for each side: a fictional Sadhvi (or Samani) for the women and girls, and a
+    fictional Muni (or Saman) for the men and boys.
+  - Check the finer details of these rules in the source books, and list them in `verify.md`, like every other point
+    of conduct.
 - **Sourced teaching.** What a fictional monastic teaches is held to the same standard as the narrator (`accuracy.md`):
   every teaching, story and quote they give must be sourced. They may not voice new doctrine.
 - **Real places described accurately.** Facts about a real place (where it is, what it looks like, what happens

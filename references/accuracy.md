@@ -105,7 +105,7 @@ Allowed only here:
 
 Never invented: tales attributed to the tradition, events in real lives, statistics, studies, quotations or dates.
 
-**Dialogue in stories (author's decision): allowed.** When retelling a true story, a Jain tale or a Zen story, you may
+**Dialogue in stories (author's decision): allowed.** When retelling a true story or a Jain tale, you may
 write dialogue the source doesn't record, to make the scene live. Limits:
 - It must follow the source's events and meaning exactly. It may voice what the source describes; it may not add
   events, change outcomes, or add a new point.

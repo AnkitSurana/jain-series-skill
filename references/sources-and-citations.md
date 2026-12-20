@@ -52,8 +52,8 @@ the same rules as everything else:
 Outside scholarship never overrides the Terapanth sources on what the tradition teaches. Where they differ, give the
 tradition's teaching as the teaching, and the scholar's view as the scholar's.
 
-**Zen stories.** Take them from a published collection in a recognized translation. Cite the collection and retell
-the story in your own words (`chapter-structure.md`, "The story").
+**Chapter stories come only from the library's books** (`chapter-structure.md`, "The story"). Outside sources can
+inform the discussion (scholars, science), never the story.
 
 **Library notes:**
 - The four जैन विद्या भाग 1–4 books have text but no vectors yet, so `similar_passages` won't find them. Use

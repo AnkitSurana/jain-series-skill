@@ -5,7 +5,8 @@
 - Every chapter and every book ends on a cliffhanger.
 - **Structure: Option 1, character-led, for now.** The author may change it later; options 2 and 3 are kept for
   reference.
-- **Each chapter's story** is a documented true story, a Jain tale or a Zen story (see "The story" below).
+- **Each chapter's story comes only from the reference books** in the library: a documented true story or a Jain
+  tale (see "The story" below). No stories from other traditions or outside sources.
 - **The number of chapters in a book depends on the topic.** Plan as many chapters as the book's question needs. No
   fixed count.
 - The doodle is a placeholder only.
@@ -18,7 +19,7 @@ Book layout, including whether step names appear in the printed book, is out of 
 **Option 1. Character-led (in use):**
 1. Teaser
 2. The characters: the scene where their real-world problems come to a head; the chapter's question arises
-3. The story (true story, Jain tale or Zen story), entering their world
+3. The story (a true story or Jain tale from the reference books), entering their world
 4. Discussion: tradition, scholars, science, and back to the characters' life
 5. Where the analogy breaks
 6. Back to the story: the story and the characters, seen anew
@@ -65,25 +66,26 @@ ages, places and facts. Check every character in the scene against the ledger. R
 chapter's cliffhanger early.
 
 ### The story (author's decision)
-Each chapter carries one story, of one of the three kinds below. Record the choice and source in `plan.md`. Check
-`ledger.md` so a story isn't repeated across the series.
+Each chapter carries one story, of one of the two kinds below. **It must come from the reference books (author's
+decision):** the books in the project's library. Never use stories from other traditions (no Zen or other
+religions' stories) or from outside sources. Record the choice and source in `plan.md`. Check `ledger.md` so a
+story isn't repeated across the series.
 
-**Order of preference (author's decision).** Look in this order, and stop at the first that fits the chapter well:
-1. **A Jain story from the chapter's reference books:** a true story or a tale told in the source books for this
-   chapter (the main sources in `series-plan.md` and the sections found for the chapter in the library).
-2. **A Jain story from elsewhere in the library:** जैन कथा-कोष, the Acharyas' other books, and the story collections
-   once they are added (flag Acharya Mahapragya's story books when one would help).
-3. **A Zen story**, only when no Jain story fits the chapter's point.
+**Where to look, in order (author's decision).** Stop at the first that fits the chapter well:
+1. **The chapter's own reference books:** a true story or a tale told in the source books for this chapter (the main
+   sources in `series-plan.md` and the sections found for the chapter in the library).
+2. **Elsewhere in the library:** जैन कथा-कोष, the Acharyas' other books, and the story collections once they are added
+   (flag Acharya Mahapragya's story books when one would help).
 
-Search properly before moving down the list (`find_labels`, `search_books`, `search_text`, `similar_passages`). If
-the chapter uses a story from step 2 or 3, say in `plan.md` why no story from the reference books fit, so the author
-can decide.
+Search properly before moving on (`find_labels`, `search_books`, `search_text`, `similar_passages`). If the story comes
+from step 2, say in `plan.md` why no story from the chapter's own reference books fit. If no suitable story is found
+in the library at all, don't take one from elsewhere: tell the author, and suggest which unprocessed book might hold
+one.
 
 | Kind | Where it comes from | Rules |
 |---|---|---|
 | **Documented true story** | Recorded events: the lives of Bhagavan Mahavira and the other Tirthankaras as the tradition records them; the Acharyas, from Acharya Bhikshu to Acharya Shri Mahashraman ji; monks, nuns and lay followers named in the sources; the Anuvrat and Preksha movements | Must be told in a source you have opened. No composite or "typical" story presented as true. Living private people only if the source is published and public, with nothing private added |
 | **Jain tale** | Story collections such as जैन कथा-कोष (in the library), Acharya Mahapragya's story books (महाप्रज्ञ की कथाएं, in `sources/Dheeraj/`, not yet processed: flag when one is needed), and tales told in the Acharyas' books | Present it as a tale or parable from the tradition, not as history. Retell it faithfully from the source |
-| **Zen story** | Published collections of Zen stories, in a recognized translation | Name it as a Zen story, never as Jain. Retell it in your own words (modern translations may be under copyright) and cite the collection. In "Where the analogy breaks", show where the Zen point meets the Jain teaching and where it parts from it |
 
 For every kind:
 - Give the exact source in `research.md`.
@@ -95,8 +97,8 @@ Ways it can enter the characters' world (choose per chapter and record in `plan.
 
 | Way | How |
 |---|---|
-| **Told** | A character, or a fictional monk or nun, tells it to another |
-| **Found** | A character reads it in a real book, or hears it told by a fictional monk or nun (never put the telling into a real person's mouth) |
+| **Told** | A character, or a fictional monk or nun, tells it to another (a Muni to male characters, a Sadhvi or Samani to female characters: `story-bible.md`) |
+| **Found** | A character reads it in a real book, or hears it told by a fictional monk or nun, following the same rule on who talks to whom (never put the telling into a real person's mouth) |
 | **Visited** | For a true story: a character is at the real place where it happened, and the story comes alive there |
 | **Mirrored** | The narrator sets the story beside the characters' moment, and the reader sees the echo |
 

@@ -52,7 +52,7 @@ writing any scene, check every character in it against the ledger.
 Written at the end of mode C, and updated after any revision. It covers:
 - the story events in a few lines, and the cliffhanger;
 - the teaching covered, in one or two lines, with the main sources;
-- the story used (true story, Jain tale or Zen story) and the practice;
+- the story used (true story or Jain tale, with its reference book) and the practice;
 - any new fact about a character (also put into the character ledger).
 
 Later chapters read these summaries, **not the earlier drafts**.

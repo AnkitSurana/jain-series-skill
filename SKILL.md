@@ -108,7 +108,8 @@ Ask which mode the user wants if it isn't clear from the request.
 ### S. Build the series cast and arc (once, before any book is planned)
 1. Read `series-plan.md` (all ten questions) and `story-bible.md`.
 2. Propose two or three different ensembles. For each give:
-   - the characters and the people around them, each with their real-world problems;
+   - the characters and the people around them, each with their real-world problems, including a fictional Sadhvi
+     (or Samani) for the female characters and a fictional Muni (or Saman) for the male characters;
    - the setting;
    - a one-paragraph arc per book, with each book's question carried by the characters;
    - the book-ending cliffhangers.
@@ -174,7 +175,7 @@ compress the ledgers (`memory-and-continuity.md`). The next book's table of cont
      Samanis. No websites for now.
    - Layer III, current science and outside scholarship: the web and published sources, following the "Science"
      and "Outside scholarship" rules (latest reviews first; only well-supported findings are attached).
-   - The chapter's story: open it in its source (library book, story collection, or published Zen collection) and
+   - The chapter's story: open it in its source in the library (a reference book or a story collection) and
      record exactly what the source says happened, so the retelling and any dramatized dialogue stay faithful.
 2. Read each Hindi section in full and understand it before taking notes (`accuracy.md` §2). For each item record:
    - the exact source you opened (and its URL or DOI for web sources)
@@ -243,14 +244,15 @@ For feedback from the author, the doctrinal reviewer, a subject expert or a read
   at the end of every chapter and every book. The story follows the book numbers 1 to 10, and each book opens with
   a short catch-up.
 - Fictional monks, nuns, Samans and Samanis may be characters, and characters may visit real places, under the
-  conditions in `story-bible.md`.
+  conditions in `story-bible.md`. Female characters interact only with Sadhvis and Samanis; male characters with
+  Munis (and Samans). A Muni speaks with a woman only in an extreme case, and only with an elderly woman.
 - No character narrates. The author's voice is option D: the story in third person, "we" when reflecting, "you" in
   the practice and the questions (`voice-and-language.md`).
 - Written for the general public, with no preferred reader. The 15–45 range sets the reading level.
 - Chapter structure: character-led, for now. The number of chapters depends on the topic.
-- Each chapter's story is a documented true story, a Jain tale (e.g. जैन कथा-कोष, Acharya Mahapragya's story books) or a Zen
-  story. A Jain story from the chapter's reference books comes first; other stories only when none fits
-  (`chapter-structure.md`).
+- Each chapter's story comes only from the reference books in the library: a documented true story or a Jain tale
+  (e.g. जैन कथा-कोष, Acharya Mahapragya's story books once added). The chapter's own reference books come first. No
+  Zen or other outside stories (`chapter-structure.md`).
 - Workflow: first the table of contents with chapters and sub-chapters; after the author agrees it, chapters are
   written one by one. A book is at most 300 pages; chapter lengths follow from that, the topic and the sources.
 - Outside scholars may be used. No websites for JVB or Acharya Shri Mahashraman ji for now. Sensitive topics
