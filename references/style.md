@@ -5,7 +5,8 @@ add the answer here. Don't settle a new form yourself.
 
 ## Names (author's decisions, 2026-12-19)
 
-**Use proper names for everyone, with their title, in full every time**, not only at the first mention. Never
+**Use proper names for everyone, with their title, in full every time**, not only at the first mention. The one
+exception is the fictional monks and nuns, who have no names (below). Never
 replace a person's name with a description ("the great teacher", "the founder", "the Lord") or a shortened form.
 
 | Person | Form to use |
@@ -18,7 +19,7 @@ replace a person's name with a description ("the great teacher", "the founder", 
 | The 1st Tirthankara | **Bhagavan Rishabhdev** (never Rishabha or Adinath) |
 | Other Tirthankaras | **Bhagavan** + name. The name form for each one is open decision 2 in SKILL.md: ask before using one |
 | Monks, nuns, Samans, Samanis named in the sources | Their title + name as the source gives it: Muni …, Sadhvi …, Saman …, Samani … |
-| Fictional monks and nuns | The same pattern, with an invented name that matches no real person |
+| Fictional monks and nuns | **No personal names** (author's decision): always "the Muni", "the Sadhvi", "the Samani", "the Saman", with the title capitalized |
 | The invented characters | Their proper names, as set in the story bible |
 
 Names of people are proper nouns: capitalize them and their titles.

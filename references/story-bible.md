@@ -85,8 +85,8 @@ Each book must still be readable on its own (proposal). So:
 Fictional monks, nuns, Samans and Samanis may be characters, and characters may visit real places (for example a
 Terapanth Bhawan, a JVB center, Ladnun, a pilgrimage site). Conditions:
 
-- **Clearly fictional.** A fictional monastic must not share the name of, or be recognizable as, a real monk or
-  nun, living or past.
+- **No names (author's decision).** Fictional monastics are never given personal names. They are always "the Muni",
+  "the Sadhvi", "the Samani" or "the Saman". They must not be recognizable as any real monk or nun, living or past.
 - **Correct conduct.** What a fictional monastic does must follow the real rules of their order, as the sources
   describe them: how they travel, eat, speak, accept alms, and use or avoid things. Sadhus and sadhvis follow
   different rules from Samans and Samanis. Check every such detail in the sources and list it in `verify.md`. Never

@@ -109,7 +109,8 @@ Ask which mode the user wants if it isn't clear from the request.
 1. Read `series-plan.md` (all ten questions) and `story-bible.md`.
 2. Propose two or three different ensembles. For each give:
    - the characters and the people around them, each with their real-world problems, including a fictional Sadhvi
-     (or Samani) for the female characters and a fictional Muni (or Saman) for the male characters;
+     (or Samani) for the female characters and a fictional Muni (or Saman) for the male characters. The monastics get
+     no personal names: always "the Muni", "the Sadhvi", "the Samani";
    - the setting;
    - a one-paragraph arc per book, with each book's question carried by the characters;
    - the book-ending cliffhangers.
