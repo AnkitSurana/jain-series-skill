@@ -24,6 +24,9 @@ replace a person's name with a description ("the great teacher", "the founder", 
 
 Names of people are proper nouns: capitalize them and their titles.
 
+"Bhagavan" is explained in the Notes at the end of the book, at its first appearance, like the other terms
+(author's decision, 2026-12-21).
+
 ## Hindi book titles (author's decision)
 In italics, written in English letters the way the title is pronounced (a plain phonetic transliteration, no
 diacritics). For example, श्रमण महावीर becomes something like *Shraman Mahaveer*: these illustrate the method, they are
@@ -45,9 +48,6 @@ program, defense. The style checker flags common British forms.
 
 ## Still open (ask the author; open decision 2 in SKILL.md)
 - The name form for each of the other Tirthankaras (Bhagavan Rishabhdev is decided).
-- Should "Bhagavan" (a title of reverence, roughly "Lord" or "the Blessed One") be explained for readers who aren't
-  Jain, the first time it appears in a book? Ask when writing the first chapter that uses the word, and record the
-  answer here.
 
 ## Terms
 One spelling per term across the series, kept in `book-series/drafts/glossary.md`:

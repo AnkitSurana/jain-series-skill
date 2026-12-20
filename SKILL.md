@@ -82,7 +82,9 @@ Per book, in `book-series/drafts/<NN>-<book-slug>/` (e.g. `book-series/drafts/02
 | `plan.md` | The table of contents: chapters and sub-chapters, the characters' arc in this book, stories, sources, cliffhangers, word budgets (mode A) |
 | `handoff.md` | What the next book needs from this one: where the characters stand, open threads, concepts taught, draft catch-up (end of book) |
 | `chNN/research.md` | Notes and sources (mode B) |
-| `chNN/draft.en.md` | The draft (modes C and E) |
+| `chNN/draft.en.md` | The draft: the reader's text only, with no citations (modes C and E) |
+| `chNN/notes.md` | The chapter's notes (sources and term explanations), printed at the end of the book (mode C) |
+| `notes.md` | The book's end-of-book Notes section: all chapters' notes gathered in order (when the book is closed) |
 | `chNN/summary.md` | A short summary of the chapter for later chapters to read instead of the draft (mode C) |
 | `chNN/verify.md` | Accuracy table and human checks (mode C) |
 | `chNN/review.md` | Review report (mode D) |
@@ -167,7 +169,8 @@ After the TOC is agreed, take the chapters **one at a time, in order**. For each
 (mode C), and present it to the author. Start the next chapter only after the author has seen this one, because
 the story and the character ledger carry forward. One chapter per working session is the safe unit.
 
-When the last chapter is approved, close the book: write `handoff.md`, add the book to `series-summary.md`, and
+When the last chapter is approved, close the book: gather all chapters' `notes.md` into the book's `notes.md` (the
+end-of-book Notes section), write `handoff.md`, add the book to `series-summary.md`, and
 compress the ledgers (`memory-and-continuity.md`). The next book's table of contents starts from that handoff.
 
 ### B. Research a chapter
@@ -203,7 +206,8 @@ open the section yourself and confirm it (`accuracy.md` §1).
    words; a fact may not.
 3. At the doodle step, insert the `::: doodle` placeholder block from `chapter-structure.md`. Don't draw or design
    the doodle.
-4. Put no citations in the running text. End the chapter with its **Notes**: a source note for every quotation,
+4. Put no citations in the running text. Write the chapter's notes in `chNN/notes.md` (they go at the end of the
+   book, not after the chapter): a source note for every quotation,
    fact, story and study, and a full term note for every Jain term appearing for the first time in the book
    (`chapter-structure.md`, "Notes"; check `ledger.md` for terms already explained in this book).
 5. End on the cliffhanger agreed in `plan.md`.
@@ -265,9 +269,10 @@ For feedback from the author, the doctrinal reviewer, a subject expert or a read
   tale (e.g. जैन कथा-कोष, Acharya Mahapragya's story books once added), the chapter's own reference books first. This
   priority always holds. Fables, motivational and biographical stories, Zen stories and historical events are used
   extremely rarely, only in the later books, and only when no Jain story makes the point (`chapter-structure.md`).
-- Every chapter ends with a **Notes** section in the style of *The Power of Habit* and *Think Like a Monk*: no
-  citations in the running text; source notes keyed to the words they belong to; and a detailed explanation of each
-  Jain term (jina, arhat, arihant, jinendra…) the first time it appears in a book (`chapter-structure.md`, "Notes").
+- A **Notes** section **at the end of each book**, in the style of *The Power of Habit* and *Think Like a Monk*: no
+  citations in the running text; source notes keyed to the words they belong to, grouped by chapter; and a detailed
+  explanation of each Jain term (jina, arhat, arihant, jinendra, Bhagavan…) at its first appearance in the book
+  (`chapter-structure.md`, "Notes").
 - Workflow: first the table of contents with chapters and sub-chapters; after the author agrees it, chapters are
   written one by one. A book is at most 300 pages; chapter lengths follow from that, the topic and the sources.
 - Outside scholars may be used. No websites for JVB or Acharya Shri Mahashraman ji for now. Sensitive topics
@@ -295,7 +300,7 @@ For feedback from the author, the doctrinal reviewer, a subject expert or a read
 | # | Question | Until decided | File |
 |---|---|---|---|
 | 1 | The characters' gender, age, setting and faith | Options proposed in mode S | story-bible.md |
-| 2 | The name form for each of the other Tirthankaras (Bhagavan Rishabhdev is decided); should "Bhagavan" be explained for readers who aren't Jain? | Ask the first time a chapter needs another Tirthankara's name, or first uses "Bhagavan"; record the answer in style.md | style.md |
+| 2 | The name form for each of the other Tirthankaras (Bhagavan Rishabhdev is decided) | Ask the first time a chapter needs another Tirthankara's name; record the answer in style.md | style.md |
 | 3 | Notes themes with no book (Geography, Myths, Problems, Sects & Society) | Handled inside books where they fit | series-plan.md |
 | 4 | Is "seeing, acting and holding" a framework for the series? | Not used as a framework | series-plan.md |
 | 5 | Central thesis | The tagline; each book's thesis is its question | series-plan.md |

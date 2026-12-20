@@ -11,8 +11,9 @@
   Jain tale. That priority always holds. Other kinds of story (fables, motivational and biographical stories, Zen
   stories, historical events) are used **extremely rarely, and only in the later books** of the series (see "Other
   stories" below).
-- **Every chapter ends with a Notes section**, in the style of books such as *The Power of Habit* and *Think Like a
-  Monk*: sources, and a detailed explanation of each term the first time it appears (see "Notes" below).
+- **The Notes go at the end of the book** (author's decision), in the style of books such as *The Power of Habit* and
+  *Think Like a Monk*: the sources, and a detailed explanation of each term at its first appearance in the book. They
+  are written chapter by chapter in a separate file and gathered at the back of the book (see "Notes" below).
 - **The number of chapters in a book depends on the topic.** Plan as many chapters as the book's question needs. No
   fixed count.
 - The doodle is a placeholder only.
@@ -34,7 +35,7 @@ Book layout, including whether step names appear in the printed book, is out of 
 9. Three questions
 10. Cliffhanger
 11. Glossary of the chapter's terms
-12. Notes
+12. Notes (written in the chapter's `notes.md`; they appear at the end of the book, not after the chapter)
 
 **Option 2. The author's notebook:**
 1. Teaser
@@ -236,17 +237,23 @@ At the end of each chapter (provisional), list every Jain or Indic term used, wi
 - in the glossary, the diacritic form (ahiṃsā, anekānta) and the Devanagari form, copied from the source.
 
 Keep one spelling per term across the series in `book-series/drafts/glossary.md`. The full explanation of a term
-goes in the Notes, at its first appearance (below).
+goes in the Notes at the end of the book, at its first appearance (below).
 
-### Notes (author's decision)
-Every chapter ends with a **Notes** section, in the style of books such as *The Power of Habit* and *Think Like a
-Monk*. The text itself stays clean: no numbers, brackets or citations in the running prose. Each note starts with the
-words from the text it belongs to, in italics, then gives the note:
+### Notes (author's decision: at the end of the book)
+The book has a **Notes** section **at the end**, in the style of books such as *The Power of Habit* and *Think Like a
+Monk*: notes grouped by chapter, after the last chapter. Nothing of it appears inside or after a chapter. The text
+stays clean: no numbers, brackets or citations in the running prose.
+
+**How it is written:** while writing each chapter, put its notes in a separate file, `chNN/notes.md`, not in the
+chapter draft. When the book is closed, gather all the chapters' notes into the book's `notes.md`, in chapter order,
+under a heading for each chapter. That file is the end-of-book Notes section.
+
+Each note starts with the words from the text it belongs to, in italics, then gives the note:
 
 (An example of the form, taken from Book 1's plan.)
 
 ```
-## Notes
+## Chapter 1. The door
 
 *"one whose knowing goes beyond the senses"*: Acharya Mahapragya, *Jain Dharm ka Pravesh Path*, 2001, para. 29.
 Acharya Mahapragya gives two meanings of jina, and prefers this one (paras. 32–33).
@@ -254,8 +261,8 @@ Acharya Mahapragya gives two meanings of jina, and prefers this one (paras. 32�
 *jina*: <the detailed explanation of the term, with its sources>
 ```
 
-Notes are in the order their words appear in the chapter. When the book is laid out, they are gathered at the back
-by chapter, as in those books (layout is out of scope for now).
+Within a chapter, notes are in the order their words appear. Page numbers are added at layout (out of scope for
+now).
 
 **Two kinds of note:**
 1. **Source notes.** Every quotation, fact, story, study and figure gets one: the full source in the forms of
@@ -272,7 +279,7 @@ by chapter, as in those books (layout is out of scope for now).
    - its sources, cited like any other note.
 
    In the text, the term gets only a short plain explanation the first time, so the reader isn't held up; the
-   detail waits in the Notes. Later chapters of the same book use the term without a new note. Each book starts
+   detail waits in the Notes at the end of the book. This covers "Bhagavan" as well. Later chapters of the same book use the term without a new note. Each book starts
    afresh, because each book must be readable on its own; a later book may give a shorter note that points back.
 
 Record in `ledger.md` which terms got a full note in which book and chapter, so none is missed or repeated within a

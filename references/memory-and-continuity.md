@@ -25,6 +25,7 @@ Per book, in `book-series/drafts/<NN>-<book-slug>/`:
 | `plan.md` | The agreed table of contents | As agreed |
 | `chNN/summary.md` | What happened in the chapter and what it taught, written after the chapter is drafted (see below) | About 150–250 words |
 | `handoff.md` | What the next book needs from this one, written when the book is finished (see below) | About 1–2 pages |
+| `chNN/notes.md`, `notes.md` | The chapter's notes; the book's end-of-book Notes section, gathered when the book is closed | Within the book's word budget |
 | `chNN/research.md`, `draft.en.md`, `verify.md`, `review.md`, `changes.md` | The full working files | As long as needed, but read only when needed |
 
 ## The character ledger: `book-series/drafts/character-ledger.md`
@@ -105,9 +106,9 @@ Don't read whole earlier drafts, whole books or the whole library "for context".
 | S | `story-bible.md`, `character-ledger.md` (starting ages and timeline), `status.md` |
 | A | `plan.md`, `status.md` |
 | B | `research.md`, `status.md` |
-| C | `draft.en.md`, `verify.md`, `summary.md`, `character-ledger.md`, `ledger.md`, `glossary.md`, `status.md` |
+| C | `draft.en.md`, `notes.md`, `verify.md`, `summary.md`, `character-ledger.md`, `ledger.md`, `glossary.md`, `status.md` |
 | D | `review.md`, `status.md` |
 | E | `draft.en.md`, `changes.md`, `summary.md`, and the ledgers if facts changed, `status.md` |
-| End of a book | `handoff.md`, `series-summary.md`, and compress the ledgers |
+| End of a book | the book's `notes.md` (gathered from the chapters), `handoff.md`, `series-summary.md`, and compress the ledgers |
 
 Then release the task in `status.md`, and save and upload (`sync.md`).

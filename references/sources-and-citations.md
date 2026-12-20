@@ -105,8 +105,9 @@ The author wants the practices and ideas tied to current science, for a better a
 - Compare fairly. Show where it meets the Jain idea and where it differs, without ranking.
 
 ## Citing in the draft (author's decision: Notes, not inline)
-- **No citations in the running text.** Every source goes in the chapter's **Notes** section, keyed by the words it
-  belongs to (`chapter-structure.md`, "Notes"), in the style of *The Power of Habit* and *Think Like a Monk*.
+- **No citations in the running text.** Every source goes in the **Notes at the end of the book**, keyed by the words
+  it belongs to (`chapter-structure.md`, "Notes"), in the style of *The Power of Habit* and *Think Like a Monk*. While
+  writing, they are kept in the chapter's `notes.md`.
 - Write each source in these forms (templates, not real references):
   - a book you read: (<author>, *<title>*, <year of the copy>, <unit> <n>), where the unit is p. / para. / line, as
     the connector gives it
