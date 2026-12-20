@@ -29,6 +29,9 @@ Title, teaser, story and everything that follows, up to the closing cliffhanger:
 
 Use whichever approach suits the topic. Never use all of them in one passage for show.
 
+**The philosophical side comes first (author's decision).** The reasoning is the heart of each chapter, not the story.
+Stories and scenes open the door; the discussion is where the reader should stay longest and think hardest.
+
 The end result should leave a mark on the reader that makes them want to read more and more.
 
 ## The three source voices stay apart

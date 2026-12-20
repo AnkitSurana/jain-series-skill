@@ -5,9 +5,12 @@
 - Every chapter and every book ends on a cliffhanger.
 - **Structure: Option 1, character-led, for now.** The author may change it later; options 2 and 3 are kept for
   reference.
-- **Each chapter's main story comes from the reference books** in the library: a documented true story or a Jain
-  tale. **Other stories may be added** besides it: fables, motivational and biographical stories, Zen stories,
-  historical events (see "The story" and "Other stories" below).
+- **The discussion is the heart of every chapter** (author's decision): the philosophical reasoning, the teaching
+  and its "why", not the story. The story and the characters' scene serve the discussion (see "Balance" below).
+- **Each chapter's main story comes from the Jain reference books** in the library: a documented true story or a
+  Jain tale. That priority always holds. Other kinds of story (fables, motivational and biographical stories, Zen
+  stories, historical events) are used **extremely rarely, and only in the later books** of the series (see "Other
+  stories" below).
 - **Every chapter ends with a Notes section**, in the style of books such as *The Power of Habit* and *Think Like a
   Monk*: sources, and a detailed explanation of each term the first time it appears (see "Notes" below).
 - **The number of chapters in a book depends on the topic.** Plan as many chapters as the book's question needs. No
@@ -97,8 +100,15 @@ For every kind:
 - Where versions of a Jain story differ, follow the Terapanth version, or the latest explanation if they don't
   contradict (`accuracy.md` §4). Record the others in `verify.md`.
 
-### Other stories (author's decision)
-Besides the main story, a chapter may use shorter stories of other kinds, where they make a point land:
+### Other stories (author's decision: extremely rare, later books only)
+**The Jain reference books always come first.** A story of another kind may be added only when all of these hold:
+- it is in one of the **later books** of the series. Until the author says from which book, none are used in
+  Books 1–4 (the Awaken circle) (open decision 10 in SKILL.md);
+- no story from the Jain reference books makes the same point, after a proper search;
+- it sharpens the discussion; it is never there for color;
+- it is **extremely minimal**: a few lines, at most one in a chapter, and in only a few chapters of a book.
+
+The kinds allowed under these conditions:
 - **fables** and parables;
 - **motivational and biographical stories** of real people;
 - **Zen stories**;
@@ -112,9 +122,9 @@ Rules:
   its point differs from the Jain teaching, say so in "Where the analogy breaks".
 - **Retell in your own words.** Modern translations and biographies may be under copyright; quote at most a
   sentence (`sources-and-citations.md`, "Copyright").
-- **Keep them short and few,** so the main story and the teaching stay at the center. They count toward the
-  chapter's word budget.
-- Plan them in the table of contents with their sources, and check `ledger.md` so none is repeated.
+- **Keep them to a few lines,** so the teaching stays at the center. They count toward the chapter's word budget.
+- Plan each one in the table of contents with its source and the reason no Jain story could make the point, so the
+  author can approve or drop it. Check `ledger.md` so none is repeated.
 
 ### How a story enters the characters' world
 Choose per chapter and record in `plan.md`:
@@ -131,6 +141,29 @@ Whatever the way:
   sound, setting).
 - Events, names, places and dates may not be added. Dialogue may be dramatized within the limits in `accuracy.md`
   §7: faithful to the source, and no new teachings in the mouths of real persons.
+
+### Balance: the discussion is the center (author's decision)
+The chapter exists for its discussion: the philosophical side, the reasoning behind the teaching, and how it applies.
+The characters' scene and the story open the door to it and come back at the end, but they don't carry the chapter.
+
+When budgeting a chapter, use this as a guide, and adjust it to the topic:
+
+| Part | Share of the chapter |
+|---|---|
+| Teaser and the characters' scene | about 15% |
+| The main story | about 10% |
+| **Discussion and "Where the analogy breaks"** | **about 50%** |
+| Back to the story, doodle placeholder, practice, three questions, cliffhanger | about 20% |
+| Glossary (the Notes are extra, at the end) | about 5% |
+
+In the discussion, go deep rather than wide:
+- give the tradition's own reasoning step by step (how the Acharya argues, not just what he concludes);
+- raise the objections a thoughtful reader would raise, and answer them from the sources;
+- use the reasoning modes from `voice-and-language.md` (logical, psychological, etymological, historical, at times
+  metaphorical) where they fit the topic;
+- keep returning to the question the chapter set out to answer.
+
+A chapter that tells its story well but leaves the discussion thin isn't finished.
 
 ### Discussion
 Four lenses. Mark each in the prose, so the reader always knows whose claim it is. Characters may voice questions and

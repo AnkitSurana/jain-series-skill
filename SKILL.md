@@ -137,7 +137,8 @@ chapters and sub-chapters; once the author agrees it, the chapters are written o
    - the question it answers
    - the main story, its source, and how it enters the characters' world: a Jain story from the chapter's reference
      books first; if it comes from elsewhere, say why (`chapter-structure.md`, "The story")
-   - any other stories planned (fable, biographical, Zen, historical), with their sources
+   - any other story planned (fable, biographical, Zen, historical): only in the later books, extremely rarely, with
+     its source and why no Jain story could make the point
    - the Jain terms that appear for the first time in the book in this chapter, which get a full term note
    - the science questions to research
    - the main sources (book, section)
@@ -156,7 +157,7 @@ chapters and sub-chapters; once the author agrees it, the chapters are written o
   with **250 words per page**, so the doodles, headings, chapter openings and glossaries fit: at most about
   **75,000 words per book**, everything included (catch-up, chapters, practices, questions, glossaries).
 - Give each chapter and sub-chapter a word budget according to the weight of its topic and how much the sources
-  hold. Show the total in `plan.md`, which must stay within the limit.
+  hold. **The discussion gets the largest share, about half of each chapter** (`chapter-structure.md`, "Balance"). Show the total in `plan.md`, which must stay within the limit.
 - When writing, keep each chapter within about 10% of its budget. If a chapter needs more, ask before taking pages
   from another.
 
@@ -220,7 +221,7 @@ Works on any draft, including one the author wrote.
 2. Run `check_style.py`.
 3. Check:
    - the structure against the choice in `plan.md`, including the doodle placeholder and the cliffhanger;
-   - the word count against the chapter's budget;
+   - the word count against the chapter's budget, and that the discussion has its share (about half) and real depth;
    - the story against its source: events unchanged, dramatized dialogue within `accuracy.md` §7;
    - the Notes: every source present, no citations left in the running text, and a full term note at each term's
      first appearance in the book;
@@ -257,10 +258,12 @@ For feedback from the author, the doctrinal reviewer, a subject expert or a read
   the practice and the questions (`voice-and-language.md`).
 - Written for the general public, with no preferred reader. The 15–45 range sets the reading level.
 - Chapter structure: character-led, for now. The number of chapters depends on the topic.
-- Each chapter's main story comes from the reference books in the library: a documented true story or a Jain tale
-  (e.g. जैन कथा-कोष, Acharya Mahapragya's story books once added), the chapter's own reference books first. Shorter
-  stories of other kinds may be added besides it: fables, motivational and biographical stories, Zen stories,
-  historical events, each real and sourced (`chapter-structure.md`).
+- **The discussion (the philosophical reasoning) is the heart of each chapter,** about half of it; the story and the
+  characters serve it (`chapter-structure.md`, "Balance").
+- Each chapter's main story comes from the Jain reference books in the library: a documented true story or a Jain
+  tale (e.g. जैन कथा-कोष, Acharya Mahapragya's story books once added), the chapter's own reference books first. This
+  priority always holds. Fables, motivational and biographical stories, Zen stories and historical events are used
+  extremely rarely, only in the later books, and only when no Jain story makes the point (`chapter-structure.md`).
 - Every chapter ends with a **Notes** section in the style of *The Power of Habit* and *Think Like a Monk*: no
   citations in the running text; source notes keyed to the words they belong to; and a detailed explanation of each
   Jain term (jina, arhat, arihant, jinendra…) the first time it appears in a book (`chapter-structure.md`, "Notes").
@@ -299,3 +302,4 @@ For feedback from the author, the doctrinal reviewer, a subject expert or a read
 | 7 | Which notebook page 3 is final | The fuller "Language" page | voice-and-language.md |
 | 8 | AI-writing rules vs punchlines | "never" and "ration" levels | ai-writing-checklist.md |
 | 9 | A Claude Desktop version (uses `jain-library`, no book text) | Not built | — |
+| 10 | From which book may other kinds of story (fables, biographical, Zen, historical) be used? | Not in Books 1–4; ask the author before using one in a later book | chapter-structure.md |
