@@ -34,8 +34,10 @@ Book layout, including whether step names appear in the printed book, is out of 
 8. A practice, tried by a character and offered to the reader
 9. Three questions
 10. Cliffhanger
-11. Glossary of the chapter's terms
-12. Notes (written in the chapter's `notes.md`; they appear at the end of the book, not after the chapter)
+11. Notes (written in the chapter's `notes.md`; they appear at the end of the book, not after the chapter)
+
+There is **no glossary at the end of a chapter** (author's decision): a list of one-line meanings reads like a
+dictionary. Every term is explained in full in the Notes instead.
 
 **Option 2. The author's notebook:**
 1. Teaser
@@ -154,8 +156,7 @@ When budgeting a chapter, use this as a guide, and adjust it to the topic:
 | Teaser and the characters' scene | about 15% |
 | The main story | about 10% |
 | **Discussion and "Where the analogy breaks"** | **about 50%** |
-| Back to the story, doodle placeholder, practice, three questions, cliffhanger | about 20% |
-| Glossary | about 5% |
+| Back to the story, doodle placeholder, practice, three questions, cliffhanger | about 25% |
 
 The **Notes** are budgeted on top of the chapter's share, but within the book's 75,000-word total: plan their length
 per chapter in `plan.md`.
@@ -198,21 +199,27 @@ It is about where a comparison stops fitting, never about whether science suppor
 ### Back to the story
 Return to the story and to the characters, and look at both again with what the reader now knows.
 
-### Doodle placeholder
-Don't draw, generate images or write an illustrator's script. Insert this block, which the author will turn into a
-doodle later:
+### Doodle placeholder (required in every chapter)
+Don't draw or generate images. Write a clear description the author can draw from later. Give it **its own
+heading**, so it can't be missed, and place it where it should appear in the chapter:
 
 ```
+## Doodle (placeholder: to be drawn by the author)
+
 ::: doodle
 Idea: <the one idea from this chapter the doodle should carry, in one sentence>
-Scene: <what is shown: setting, people or objects, what is happening>
-Contrast or twist: <the before/after or the surprise that makes it work, if any>
-Text in the doodle: <caption or speech bubble, at most one short line, or "none">
-Placement: <after which paragraph or step>
+What the reader should feel: <the reaction it should get: a smile, a pause, recognition…>
+Scene: <the setting, the people or objects, what is happening>
+Composition: <what is in the center, what is around it, foreground and background>
+The key detail: <the one visual detail that makes the idea land>
+Expressions: <faces and body language of the people shown>
+Text in the doodle: <one caption or speech bubble, at most one short line, or "none">
+Size and placement: <half page or full page; after which section>
 :::
 ```
 
-Keep it to these five lines. It must describe only things the chapter itself says.
+Every line must be filled in, and everything in it must come from the chapter itself (its scene, story or teaching).
+A chapter isn't finished without this block.
 
 ### A practice
 One small thing to try this week, tried first by a character. It must be:
@@ -231,13 +238,10 @@ and one open question.
 Ends every chapter (`story-bible.md`, "Cliffhangers"). The last chapter of a book ends on the book's cliffhanger.
 Then write the chapter summary and update the character ledger (`memory-and-continuity.md`).
 
-### Glossary
-At the end of each chapter (provisional), list every Jain or Indic term used, with a one-line meaning:
-- plain spelling in the text (ahimsa, anekanta);
-- in the glossary, the diacritic form (ahiṃsā, anekānta) and the Devanagari form, copied from the source.
-
-Keep one spelling per term across the series in `book-series/drafts/glossary.md`. The full explanation of a term
-goes in the Notes at the end of the book, at its first appearance (below).
+### Terms and spellings
+No glossary is printed at the end of a chapter; terms are explained in the Notes. Keep the internal record of
+spellings in `book-series/drafts/glossary.md`: one line per term, with the plain form used in the text, the diacritic
+form and the Devanagari copied from the source. It is a working list for consistency, not part of the book.
 
 ### Notes (author's decision: at the end of the book)
 The book has a **Notes** section **at the end**, in the style of books such as *The Power of Habit* and *Think Like a
@@ -248,21 +252,31 @@ stays clean: no numbers, brackets or citations in the running prose.
 chapter draft. When the book is closed, gather all the chapters' notes into the book's `notes.md`, in chapter order,
 under a heading for each chapter. That file is the end-of-book Notes section.
 
-Each note starts with the words from the text it belongs to, in italics, then gives the note:
+**The form of each note (author's decision, from *The Power of Habit*'s Notes pages).** Each note starts with a
+**lead-in**: the opening words of the sentence it belongs to, copied exactly from the chapter, **in bold**. Then,
+on the same line, the source, and then any explanation in full sentences. In the printed book a page number will
+stand before the lead-in; in the drafts there is none (layout is out of scope for now).
 
-(An example of the form, taken from Book 1's plan.)
+- The lead-in is a phrase of about 4 to 10 words, never a single word. For a term, use the opening words of the
+  sentence where the term first appears, then name the term in italics with a colon: `**lead-in** *term*: …`.
+- Copy the lead-in exactly as it stands in the chapter, so a reader can find the place.
+- One note per place. If a sentence needs both a source and a term explanation, put them in the same note.
+- Under each chapter heading, start with a short paragraph listing the short names used for the sources.
+
+(An example of the form, from Book 1, Chapter 1.)
 
 ```
 ## Chapter 1. The door
 
-*"one whose knowing goes beyond the senses"*: Acharya Mahapragya, *Jain Dharm ka Pravesh Path*, 2001, para. 29.
-Acharya Mahapragya gives two meanings of jina, and prefers this one (paras. 32–33).
+**The word "Jain" comes from jina** *Pravesh Path*, paras. 29, 32. *jina*: Acharya Mahapragya gives two
+meanings. The first is "one whose knowing goes beyond the senses" (para. 29); the second, "one who has conquered
+attachment and aversion" (para. 32). …
 
-*jina*: <the detailed explanation of the term, with its sources>
+**Madduka's answer was careful** *Pravesh Path*, paras. 104–128. The dialogue keeps the source's questions and
+answers. …
 ```
 
-Within a chapter, notes are in the order their words appear. Page numbers are added at layout (out of scope for
-now).
+Within a chapter, notes are in the order their lead-ins appear.
 
 **Two kinds of note:**
 1. **Source notes.** Every quotation, fact, story, study and figure gets one: the full source in the forms of

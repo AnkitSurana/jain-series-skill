@@ -95,7 +95,7 @@ Per book, in `book-series/drafts/<NN>-<book-slug>/` (e.g. `book-series/drafts/02
 - No PDF, and no design: no layout, fonts, colors, images, covers or page styling.
 - Book formatting (page layout, front and back matter, typesetting) is out of scope for now.
 - Simple headings are fine: one `##` heading per chapter step, so the author can find and edit each part. Also
-  plain paragraphs, the doodle placeholder block, and simple lists in the glossary and the three questions.
+  plain paragraphs, the doodle placeholder block, and a simple list for the three questions.
 
 Drafts stay on this computer; don't upload them or the book text anywhere (project rule).
 
@@ -204,8 +204,8 @@ open the section yourself and confirm it (`accuracy.md` §1).
    `plan.md`, plus `voice-and-language.md` and `style.md`.
 2. Every factual sentence traces to `research.md`, including facts spoken by characters. A punchline may be your own
    words; a fact may not.
-3. At the doodle step, insert the `::: doodle` placeholder block from `chapter-structure.md`. Don't draw or design
-   the doodle.
+3. At the doodle step, insert the doodle placeholder, under its own heading, with every line of the description filled
+   in (`chapter-structure.md`, "Doodle placeholder"). Don't draw it. A chapter without it isn't finished.
 4. Put no citations in the running text. Write the chapter's notes in `chNN/notes.md` (they go at the end of the
    book, not after the chapter): a source note for every quotation,
    fact, story and study, and a full term note for every Jain term appearing for the first time in the book
@@ -228,8 +228,11 @@ Works on any draft, including one the author wrote.
    - the structure against the choice in `plan.md`, including the doodle placeholder and the cliffhanger;
    - the word count against the chapter's budget, and that the discussion has its share (about half) and real depth;
    - the story against its source: events unchanged, dramatized dialogue within `accuracy.md` §7;
-   - the Notes: every source present, no citations left in the running text, and a full term note at each term's
-     first appearance in the book;
+   - the Notes: every source present, no citations left in the running text, a full term note at each term's first
+     appearance in the book, and every note in the agreed form (bold lead-in of 4–10 words copied from the text, then
+     the source and explanation; never a one-word key);
+   - the doodle placeholder: present, under its own heading, every line filled in;
+   - no glossary at the end of the chapter;
    - continuity against `book-series/drafts/story-bible.md`, `character-ledger.md` and the previous chapter's `summary.md`
      (names, ages, facts, what each character knows, the previous cliffhanger picked up);
    - the language against `voice-and-language.md` and the three rules;
@@ -304,7 +307,7 @@ For feedback from the author, the doctrinal reviewer, a subject expert or a read
 | 3 | Notes themes with no book (Geography, Myths, Problems, Sects & Society) | Handled inside books where they fit | series-plan.md |
 | 4 | Is "seeing, acting and holding" a framework for the series? | Not used as a framework | series-plan.md |
 | 5 | Central thesis | The tagline; each book's thesis is its question | series-plan.md |
-| 6 | Glossary place; diacritics | End of each chapter; plain in text, diacritics and Devanagari in the glossary | chapter-structure.md |
+| 6 | Diacritics | Plain spelling in the text; diacritics and Devanagari in the internal glossary.md and in the term notes | chapter-structure.md |
 | 7 | Which notebook page 3 is final | The fuller "Language" page | voice-and-language.md |
 | 8 | AI-writing rules vs punchlines | "never" and "ration" levels | ai-writing-checklist.md |
 | 9 | A Claude Desktop version (uses `jain-library`, no book text) | Not built | — |
