@@ -52,9 +52,10 @@ the same rules as everything else:
 Outside scholarship never overrides the Terapanth sources on what the tradition teaches. Where they differ, give the
 tradition's teaching as the teaching, and the scholar's view as the scholar's.
 
-**Stories.** Each chapter's main story comes from the library's books. Shorter stories of other kinds (fables,
-motivational and biographical stories, Zen stories, historical events) may be added, each from a published source
-you have opened and cited in the Notes (`chapter-structure.md`, "Other stories").
+**Stories.** Each chapter's main story comes from the Jain reference books in the library, always. Stories of other
+kinds (fables, motivational and biographical stories, Zen stories, historical events) are used extremely rarely, only
+in the later books, and only when no Jain story makes the point; each from a published source you have opened and
+cited in the Notes (`chapter-structure.md`, "Other stories").
 
 **Library notes:**
 - The four जैन विद्या भाग 1–4 books have text but no vectors yet, so `similar_passages` won't find them. Use

@@ -156,7 +156,7 @@ chapters and sub-chapters; once the author agrees it, the chapters are written o
 **Length (author's decision).** A book is **at most 300 pages**. Budget every chapter against that limit:
 - Page size (author's decision): 5 × 8 inches. A page that size holds roughly 250–300 words of book text. Plan
   with **250 words per page**, so the doodles, headings, chapter openings and glossaries fit: at most about
-  **75,000 words per book**, everything included (catch-up, chapters, practices, questions, glossaries).
+  **75,000 words per book**, everything included (catch-up, chapters, practices, questions, glossaries and Notes).
 - Give each chapter and sub-chapter a word budget according to the weight of its topic and how much the sources
   hold. **The discussion gets the largest share, about half of each chapter** (`chapter-structure.md`, "Balance"). Show the total in `plan.md`, which must stay within the limit.
 - When writing, keep each chapter within about 10% of its budget. If a chapter needs more, ask before taking pages

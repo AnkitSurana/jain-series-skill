@@ -154,7 +154,10 @@ When budgeting a chapter, use this as a guide, and adjust it to the topic:
 | The main story | about 10% |
 | **Discussion and "Where the analogy breaks"** | **about 50%** |
 | Back to the story, doodle placeholder, practice, three questions, cliffhanger | about 20% |
-| Glossary (the Notes are extra, at the end) | about 5% |
+| Glossary | about 5% |
+
+The **Notes** are budgeted on top of the chapter's share, but within the book's 75,000-word total: plan their length
+per chapter in `plan.md`.
 
 In the discussion, go deep rather than wide:
 - give the tradition's own reasoning step by step (how the Acharya argues, not just what he concludes);
