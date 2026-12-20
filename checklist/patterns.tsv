@@ -61,7 +61,7 @@ never	en	0	utm_source=|referrer=grok	tracking link
 # --- Author's style decisions (references/style.md) ---
 never	en	0	(?<!Bhagavan )(?<!Bhagavan\n)\bMahavira\b	style.md: always "Bhagavan Mahavira"
 never	en	0	(?<!Acharya )(?<!Acharya\n)\bMahapragya\b|\bMaha[- ]?praj(n|ñ)a\b	style.md: always "Acharya Mahapragya"
-never	en	0	(?<!Acharya Shri )(?<!Acharya Shri\n)(?<!Shri\n)\bMahashraman\b|\bMahashraman\b(?![ \n]ji)	style.md: always "Acharya Shri Mahashraman ji"
+never	en	0	(?<!Acharya Shri )(?<!Acharya Shri\n)(?<!Acharya\nShri )(?<!Shri\n)\bMahashraman\b|\bMahashraman\b(?![ \n]ji)	style.md: always "Acharya Shri Mahashraman ji"
 never	en	0	\bVikram Samvat\b|\bV\.? ?S\.? \d{3,4}\b|\bA\.?D\.? \d|\b\d{1,4} B\.?C\.?\b	style.md: use CE / BCE only
 check	en	0	\b(we|us) Jains\b|\bwe as Jains\b|(^|[.!?]\s+)I (have|think|believe|remember|feel)\b	voice option D: fine inside a character's speech; in the narrator's or author's voice, "we" must include every reader and the author is never "I"
 never	en	0	\b(colou?r(?<!color)|honour|behaviour|favour|labour|neighbour|humour|rumour)(s|ed|ing|ful|able)?\b|\b(centre|theatre|metre|fibre)s?\b|\bcatalogue\b|\btravell(ed|ing|er)\b|\bprogramme\b|\b(defence|offence)\b|\bpractis(e|es|ed|ing)\b	style.md: American spelling
